@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GHI · Visual Direction v3 · полные страницы H01/P01</title>
+<style>
+body{margin:0;font:16px/1.5 Arial,sans-serif;background:#e9e4d8;color:#192836}
+header{padding:18px 28px;background:#192836;color:#fff}header h1{margin:0;font:400 24px Georgia,serif}header p{margin:4px 0 0;font-size:14px;color:#d9d2c3}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;padding:22px 28px;max-width:1700px;margin:auto}
+.bar{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:14px}.grp{display:flex;gap:4px;align-items:center}.grp b{font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px;color:#526B5C}
+button{font:inherit;font-size:14px;padding:7px 12px;border:1px solid #b99555;background:#fffdf9;color:#192836;border-radius:4px;cursor:pointer;min-height:36px}button:disabled{opacity:.4;cursor:not-allowed}button[aria-pressed=true]{background:#192836;color:#fff;border-color:#192836}
+.view{background:#cfc8b8;border:1px solid #b99555;border-radius:6px;padding:14px;overflow:auto;text-align:center}
+iframe{border:0;background:#fff;box-shadow:0 6px 24px #0003;transform-origin:0 0;display:block}.box{margin:auto;overflow:hidden}
+aside{background:#fffdf9;border:1px solid #b99555;border-radius:6px;padding:18px 20px;font-size:14.5px;align-self:start}
+aside h2{font:400 21px Georgia,serif;margin:0 0 8px}aside h3{font:700 13px Arial;letter-spacing:.08em;text-transform:uppercase;color:#526B5C;margin:16px 0 4px}
+aside ul{margin:0;padding-left:18px}aside li{margin:3px 0}a{color:#192836}
+@media(max-width:1100px){.wrap{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>H01 как у заказчика · P01 полная страница в его стиле</h1><p>Закрытый design review. Иллюстративные изображения не являются реальными участниками. Публиковать нельзя.</p></header>
+<div class="wrap"><section>
+<div class="bar">
+<div class="grp"><b>Страница</b><button data-k="pg" data-v="H01" aria-pressed="true">H01 заказчика (без изменений)</button><button data-k="pg" data-v="P01_v3" aria-pressed="false">P01 полная страница (моя)</button><button data-k="pg" data-v="P01" aria-pressed="false">P01 заказчика (для сравнения)</button></div>
+<div class="grp"><b>Состояние</b><button data-k="st" data-v="" aria-pressed="true">Populated</button><button data-k="st" data-v="_empty" aria-pressed="false">Founding</button><button data-k="st" data-v="_loading" aria-pressed="false">Loading</button><button data-k="st" data-v="_error" aria-pressed="false">Error</button><button data-k="st" data-v="_nomatch" aria-pressed="false">No match</button></div>
+<div class="grp"><b>Экран</b><button data-k="sz" data-v="1440x900" aria-pressed="true">1440×900</button><button data-k="sz" data-v="768x1024" aria-pressed="false">768×1024</button><button data-k="sz" data-v="390x844" aria-pressed="false">390×844</button><button data-k="sz" data-v="320x568" aria-pressed="false">320×568</button></div>
+</div>
+<div class="view"><div class="box" id="bx"><iframe id="f" title="Макет" width="1440" height="900"></iframe></div></div><p id="sc" style="font-size:12px;margin:6px 0 0">Размер экрана показан в реальных пикселях, картинка уменьшена под окно.</p>
+<p style="font-size:13px">Откройте макет отдельно: <a id="o" href="#" target="_blank">открыть в новой вкладке</a>. Доски со скриншотами: <a href="BOARD_H01_v3.png">H01</a> · <a href="BOARD_P01_v3.png">P01</a>.</p>
+</section>
+<aside><h2>Что здесь</h2>
+<h3>H01 — как у заказчика</h3><ul><li>Файлы <code>design/H01.html</code> и <code>H01_empty.html</code> взяты из пакета заказчика без единой правки (проверено сравнением файлов). Градиент, расположение текста и мозаика его.</li></ul>
+<h3>P01 — полная страница (моя)</h3><ul><li>Первый экран принят: те же шапка, градиент, шрифты, кнопки заказчика; равные карточки, головы не обрезаны.</li><li>Ниже: P01-02 фильтры (поиск, страна, участие, организация, очистка), P01-03 мозаика из шести равных карточек, P01-04 пагинация, P01-05 Add Your Voice, подвал.</li><li>Лишний блок с фото района убран; плитка «Stand together» уже есть в мозаике.</li><li>Состояния: Populated, Founding, Loading (заготовки карточек), Error (заголовок, приглашение и «Try again» остаются), No match.</li><li>В Populated любой поиск или фильтр показывает состояние No match: это макет, настоящих профилей нет.</li></ul>
+<h3>H01 — состояния Wall</h3><ul><li>Loading и Error сделаны копиями клиентского H01: заменена только сетка Wall, всё остальное его.</li></ul>
+<h3>Служебные подписи</h3><ul><li>Пунктирные рамки «Design review note» не публичный текст. Тексты сообщений состояний (loading, error, no match, пагинация) временные, на согласование: CC-38.</li></ul><h3>Что нужно знать</h3><ul><li>На мобильной версии H01 заказчик сам скрывает блок «Discover our solution», строку «Free to join…» и «A statement worth sharing». Я его не менял, но это записано как CC-37.</li><li>В мобильной шапке нет ссылки «Global Dream Wall» (CC-31) — тоже как у заказчика.</li><li>Светлая версия v2 сохранена в архиве как запасной вариант.</li></ul></aside></div>
+<script>
+const st={pg:'H01',st:'',sz:'1440x900'},f=document.getElementById('f');
+const ok=(pg,s)=>pg==='P01'?(s===''||s==='_empty'):pg==='H01'?s!=='_nomatch':true;
+function up(){if(!ok(st.pg,st.st))st.st='';const[w,h]=st.sz.split('x');document.querySelectorAll('button[data-k=st]').forEach(b=>b.disabled=!ok(st.pg,b.dataset.v));const u=`design/${st.pg}${st.st}.html`;f.src=u;f.width=w;f.height=h;const vw=document.querySelector('.view').clientWidth-28,k=Math.min(1,vw/w);f.style.transform=`scale(${k})`;const bx=document.getElementById('bx');bx.style.width=(w*k)+'px';bx.style.height=(h*k)+'px';document.getElementById('o').href=u;
+document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',st[b.dataset.k]===b.dataset.v))}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{st[b.dataset.k]=b.dataset.v;up()});up();addEventListener('resize',up);
+</script></body></html>

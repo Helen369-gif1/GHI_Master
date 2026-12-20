@@ -1,0 +1,123 @@
+{
+  "policy": "Marketing Legend v1.0, 11 Dec 2026; sponsorship per owner-approved concept; illustrative HQV only",
+  "tests": [
+    {
+      "id": "FIN-01",
+      "type": "housing",
+      "input": {
+        "value": 1000000,
+        "down": 20,
+        "rate": 7,
+        "term": 30,
+        "costs": 24000,
+        "year": 1
+      },
+      "expected": {
+        "traditional": 7322.419961433459,
+        "fee": 5833.333333333333,
+        "difference": 1489.0866281001263,
+        "capital": 200000
+      }
+    },
+    {
+      "id": "FIN-02",
+      "type": "housing",
+      "input": {
+        "value": 1000000,
+        "down": 20,
+        "rate": 7,
+        "term": 30,
+        "costs": 24000,
+        "year": 2
+      },
+      "expected": {
+        "fee": 6125
+      }
+    },
+    {
+      "id": "FIN-03",
+      "type": "housing",
+      "input": {
+        "value": 1000000,
+        "down": 100,
+        "rate": 0,
+        "term": 30,
+        "costs": 24000,
+        "year": 1
+      },
+      "expected": {
+        "traditional": 2000,
+        "fee": 5833.333333333333
+      }
+    },
+    {
+      "id": "FIN-04",
+      "type": "qual",
+      "input": {
+        "value": 1000000,
+        "hqv": 100,
+        "member": 500,
+        "sponsor": 1500
+      },
+      "expected": {
+        "requirement": 200000,
+        "required": 2000,
+        "gap": 0
+      }
+    },
+    {
+      "id": "FIN-05",
+      "type": "benefactor",
+      "input": {
+        "value": 1000000,
+        "hqv": 150,
+        "member": 750,
+        "locked": 1500,
+        "other": 0,
+        "value2": 1000000,
+        "member2": 500
+      },
+      "expected": {
+        "remain": 584,
+        "released": 916,
+        "shortfall": 0,
+        "gap2": 834,
+        "cover2": 834,
+        "short2": 0
+      }
+    },
+    {
+      "id": "FIN-06",
+      "type": "benefactor",
+      "input": {
+        "value": 1000000,
+        "hqv": 50,
+        "member": 500,
+        "locked": 1500,
+        "other": 1000,
+        "value2": 1000000,
+        "member2": 500
+      },
+      "expected": {
+        "remain": 1500,
+        "released": 0,
+        "shortfall": 2000,
+        "gap2": 3500,
+        "cover2": 0,
+        "short2": 3500
+      }
+    },
+    {
+      "id": "FIN-07",
+      "type": "growth",
+      "input": {
+        "start": 1000,
+        "factor": 1.5,
+        "rounds": 6
+      },
+      "expected": {
+        "total": 32173
+      }
+    }
+  ]
+}

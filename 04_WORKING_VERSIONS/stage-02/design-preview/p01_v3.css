@@ -1,0 +1,38 @@
+/* P01 v3 — second page proposal in the client's own visual language (navy gradient from style.css).
+   Only the hero (P01-01) is redesigned; header, texts, colours and the rest of the page are the client's. */
+.p01v3{padding:44px 0 38px}
+.p01v3 .shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}.p01v3 .shell>div:last-child{justify-self:end;width:100%;max-width:660px}
+.p01v3 h1{font-size:clamp(40px,4.9vw,70px);line-height:1.04}.brd{display:none}@media(min-width:1001px){.brd{display:inline}.p01v3 h1{white-space:nowrap}}
+.p01v3 .wall-tagline{max-width:420px}
+.p01v3 .intro{max-width:420px}
+.pv-mos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:660px}
+.pv-t{position:relative;display:block;overflow:hidden;border-radius:5px;background:#243848;margin:0;text-decoration:none;min-width:0;aspect-ratio:1.18}
+.pv-t img{width:100%;height:100%;object-fit:cover;display:block}
+.pv-t small{position:absolute;left:0;bottom:0;background:#0b1724e8;color:#fff;padding:6px 8px;font-size:11px;line-height:1.2}
+.pv-t:hover img{filter:brightness(1.06)}
+.pv-add{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;text-align:center;padding:10px;background:#193344;border:1px solid #e2c38a;color:#fff}
+.pv-add b{font:38px/1 Georgia,serif;color:#e2c38a;font-weight:400}.pv-add strong{font:400 21px/1.1 Georgia,serif}.pv-add span{font-size:13px;color:#e2c38a}
+.pv-std{background:transparent;border-color:#c6a46899}
+/* founding: panel (2x2 cells) + two action cards + three step cards, all cells equal */
+.pv-panel{grid-column:1/3;grid-row:1/3;background:linear-gradient(130deg,#1b3445,#10202d);border:1px solid #c6a46880;border-radius:5px;padding:26px 30px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.pv-panel h3{font-size:34px;line-height:1.1;color:#fff;margin:0 0 12px;font-weight:400}
+.pv-panel>p{font-size:16px;color:#e0e4e5;max-width:440px;margin:0 0 18px}
+.pv-mos.found .pvI{grid-column:3;grid-row:1}.pv-mos.found .pvS{grid-column:3;grid-row:2}
+.pvI .sil{width:40%;max-width:84px;height:auto;margin-bottom:6px}
+.pv-step{display:flex;flex-direction:column;justify-content:flex-start;gap:10px;padding:22px 18px;border:1px solid #c6a46855;background:#10202dcc;color:#e5e5df}
+.pv-step i{font:400 34px/1 Georgia,serif;color:#e2c38a;font-style:normal}.pv-step p{margin:0;font-size:16px;line-height:1.35;color:#e5e5df}
+@media(max-width:1000px){
+ .p01v3 .shell>div:last-child{justify-self:stretch;max-width:none}
+ .p01v3 .shell{grid-template-columns:1fr;gap:28px}.p01v3 .intro,.p01v3 .wall-tagline{max-width:none}
+ .pv-mos.found{aspect-ratio:759/640}
+}
+@media(max-width:640px){
+ .p01v3{padding:20px 0 24px}
+ .p01v3 h1{font-size:34px}.p01v3 .wall-tagline{font-size:19px}.p01v3 .intro{font-size:15px}
+ .pv-mos{grid-template-columns:repeat(2,1fr);gap:6px;max-width:none}.pv-t{aspect-ratio:1.2}
+ .pv-add b{font-size:24px}.pv-add strong{font-size:16px}.pv-add span{font-size:12px}.pv-t small{font-size:9px;padding:3px 5px}
+ .pv-panel{grid-column:1/3;grid-row:auto;padding:16px}.pv-panel h3{font-size:24px}.pv-panel>p{font-size:14px;margin-bottom:12px}
+ .pv-mos.found{display:flex;flex-wrap:wrap;gap:6px}.pv-mos.found>*{flex:0 0 100%}.pv-mos.found .pvI,.pv-mos.found .pvS{flex:0 0 calc(50% - 3px)}
+ .pv-step{grid-column:1/3;flex-direction:row;align-items:center;gap:14px;aspect-ratio:auto;padding:10px 14px}.pv-step i{font-size:26px}.pv-step p{font-size:14px}
+}
+@media(max-width:360px){.p01v3{padding:12px 0 16px}.p01v3 h1{font-size:28px;margin-bottom:8px}.p01v3 .wall-tagline{font-size:16px;margin-bottom:8px}.p01v3 .intro{font-size:13.5px;line-height:1.4;margin:0 0 8px}.p01v3 .wall-kicker{font-size:10px;margin-bottom:5px}.p01v3 .actions{margin-top:10px;gap:10px;flex-wrap:nowrap}.p01v3 .actions .btn{padding:10px 12px;font-size:13px}.p01v3 .actions .secondary{font-size:13px}.p01v3 .design-caption{margin-top:8px}.p01v3 .shell{gap:16px}}

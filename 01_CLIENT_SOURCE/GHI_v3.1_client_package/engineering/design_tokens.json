@@ -1,0 +1,31 @@
+{
+  "brand": {
+    "navy": "#0B1724",
+    "gold": "#B99555",
+    "goldCTA": "#C6A468",
+    "ivory": "#F5F0E6",
+    "green": "#526B5C",
+    "ink": "#192836",
+    "paper": "#FFFDF9"
+  },
+  "typography": {
+    "headline": "Georgia or approved licensed editorial serif",
+    "body": "Arial/system sans or approved licensed equivalent",
+    "body_min_px": 16
+  },
+  "breakpoints": [
+    320,
+    390,
+    640,
+    768,
+    1000,
+    1440
+  ],
+  "layout": {
+    "max_width": 1280,
+    "desktop_gutter": 44,
+    "mobile_gutter": 24
+  },
+  "motion": "content visible by default; reduced motion",
+  "status": "proposed v3 design review tokens"
+}
