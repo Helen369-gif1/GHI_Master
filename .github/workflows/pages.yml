@@ -1,0 +1,30 @@
+# Публикует на GitHub Pages ТОЛЬКО папку 05_WEBSITE (клиентские документы и черновики не публикуются).
+name: Deploy site to GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: ['05_WEBSITE/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check paths
+        run: python3 07_QA/check_paths.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: 05_WEBSITE
+      - id: deployment
+        uses: actions/deploy-pages@v4
