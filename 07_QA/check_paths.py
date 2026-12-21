@@ -19,6 +19,7 @@ for mount in ('/', '/GHI_Master/'):
                 items = [x.strip().split(' ')[0] for x in val.split(',')] if attr == 'srcset' else [val]
                 for it in items:
                     if not it or it.startswith(('#', 'data:', 'mailto:', 'tel:', 'http://', 'https://')): continue
+                    if rel == '404.html' and it == '/': continue  # 404 лежит на любой глубине; для github.io ссылку на подкаталог ставит скрипт в самой странице
                     n += 1
                     u = urlparse(urljoin(base, it)); path = unquote(u.path)
                     if not path.startswith(mount):

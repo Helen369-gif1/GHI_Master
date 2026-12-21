@@ -59,3 +59,21 @@
 | 10 | ribbon-top-10-street-trees.jpg | H01-03 | 1000×1000 | 10 |
 
 Права и источник не подтверждены.
+
+## Нижняя лента H01-13 (21.12.2026)
+Десять новых фото в `05_WEBSITE/assets/img/` заменили прежние в `div.g-final-img[data-mq="right"]`. Высота всех 960 px, не обрезаются. Права и источник не подтверждены.
+
+| № | Файл | Слот | Размер | Порядок |
+|---|---|---|---|---|
+| 1 | ribbon-bottom-01-rural-farmhouse.jpg | H01-13 | 1824×960 | 1 |
+| 2 | ribbon-bottom-02-farmers-market.jpg | H01-13 | 1440×960 | 2 |
+| 3 | ribbon-bottom-03-small-town-homes.jpg | H01-13 | 1728×960 | 3 |
+| 4 | ribbon-bottom-04-father-daughter.jpg | H01-13 | 768×960 | 4 |
+| 5 | ribbon-bottom-05-main-street.jpg | H01-13 | 1632×960 | 5 |
+| 6 | ribbon-bottom-06-gardener.jpg | H01-13 | 960×960 | 6 |
+| 7 | ribbon-bottom-07-village-road.jpg | H01-13 | 1724×960 | 7 |
+| 8 | ribbon-bottom-08-dog-walk.jpg | H01-13 | 1248×960 | 8 |
+| 9 | ribbon-bottom-09-country-neighborhood.jpg | H01-13 | 1920×960 | 9 |
+| 10 | ribbon-bottom-10-neighborhood-picnic.jpg | H01-13 | 1632×960 | 10 |
+
+Права и источник не подтверждены.
