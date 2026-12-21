@@ -458,3 +458,6 @@
 - «Previous / 1 / Next», «No supporters match your search.», «Try fewer filters or a different search.», «Clear filters» — временные тексты CC-38.
 - Убраны служебные «View founding state», «Design reference index», developer-подпись фильтров (CC-39).
 - Мобильные (390×844, 320×568): портреты ниже сгиба — расхождение с Wall-first (правило 6), см. PROJECT_STATUS.
+
+## CC-40 — новые служебные подписи кнопки паузы (22.12.2026)
+Кнопка паузы лент имеет только aria-label «Pause photo motion» / «Play photo motion» (видимого текста нет). Нет в утверждённых источниках — нужна проверка владелицей. Кадры лент — временные заглушки из имеющихся файлов (см. PHOTO_REQUEST_RIBBONS.md); подписи alt взяты из существующих.

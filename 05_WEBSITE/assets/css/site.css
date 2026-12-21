@@ -47,3 +47,8 @@ html{scroll-padding-top:100px}
 .nav.on-light details[open]{background:#0b1724}
 .nav.on-light details[open] a,.nav.on-light details[open] summary{color:#fff}
 .nav.on-light details[open] a.wall-nav{color:#f0ce8d}
+
+/* One-shot scroll videos (H01-06, Voices) */
+.g-video{display:block;width:100%;height:100%;object-fit:cover}
+#H01-06 .g-video{object-position:50% 50%}
+.g-voices .g-video{object-position:50% 30%}

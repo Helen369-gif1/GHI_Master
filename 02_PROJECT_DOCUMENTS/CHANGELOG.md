@@ -22,3 +22,5 @@
 
 | 21.12.2026 | P01 собрана: `05_WEBSITE/people/index.html`, `assets/css/people.css`, `assets/js/people.js`, 26 JPG в `assets/img/p01/`. Скриншоты — `stage-01/boards_v7/` |
 | 21.12.2026 | P01: на телефоне (≤700px) коллаж поднят под заголовок и слоган (people.css, разметка p7-txt/p7-head/p7-body); скриншоты boards_v7 обновлены |
+
+| 22.12.2026 | Editorial Motion v2 (H01, P01): `assets/css/motion.css`, `assets/js/motion.js` — две движущиеся фотоленты на H01 (H01-03 справа налево, H01-13 слева направо; по 10 кадров, бесшовный цикл, пауза), медленное движение фото в коллажах и крупных кадрах (18–25 с), параллакс панорам, встречное движение колонок коллажа P01, готовность к видео. Запрос фото: `PHOTO_REQUEST_RIBBONS.md`. QA: `07_QA/motion/` |
