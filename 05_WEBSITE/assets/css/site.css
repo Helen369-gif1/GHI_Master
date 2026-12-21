@@ -1,0 +1,20 @@
+/* site.css — build-only additions (no new sizes/colours). <picture> wrappers must not change the layout of v5.css photo rules. */
+.w-bleed picture,.w-offset picture,.w-voice picture{display:contents}
+
+/* Minimum text size 14px (owner decision 20.12.2026, DEC-28). Overrides client/prototype sizes below 14px. */
+.nav-wall-mobile,.notice,.wall-demo-switch,.eyebrow,.v-eb,.wall-kicker,.mission-note,.design-caption,.wall-person small,.wall-add span,.nav .btn,.w-lab,.w-bleed figcaption,.w-offset figcaption,.w-cap,.v-calc button.btn,.small,.footgrid h3,.footgrid a,.float-gia,.w-side a,.w-side a span{font-size:14px!important}
+@media(max-width:640px){.mission-lead p,.wall-feature .wall-copy,.wall-feature .secondary,.wall-add strong,.nav-wall-mobile{font-size:14px!important}}
+@media(max-width:360px){.wall-add{aspect-ratio:auto!important;min-height:84px!important}}
+
+/* v6 build: minimum text size 14px (DEC-28) for g- classes; all sizes of headings stay in v6.css variables */
+.g-eyebrow,.g-small,.g-tag,.g-note,.g .disclaimer,.g .results .small,.g .results #capital,.g-step p{font-size:14px!important}
+@media(max-width:900px){.g-tag{white-space:normal;max-width:calc(100% - 24px)}}
+/* No round elements (CLAUDE.md rule 9; DEC-24): floating "Ask Gia" button and avatar are rectangles */
+.float-gia{border-radius:2px!important}
+.float-gia img{border-radius:0!important;width:32px!important;height:40px!important;object-position:50% 15%}
+.wall-empty .empty-slots span{border-radius:0!important}
+/* H01-13 strip: equal columns, taller, heads kept in frame (owner note 21.12) */
+.g-final-img{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;height:clamp(200px,28vw,400px)}
+.g-final-img img{width:100%;height:100%;min-width:0;object-fit:cover;object-position:50% 12%}
+.g-final-img img:nth-child(2){object-position:50% 0%}
+@media(max-width:900px){.g-final-img{height:clamp(150px,40vw,260px)}}

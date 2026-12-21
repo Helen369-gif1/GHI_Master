@@ -1,0 +1,6 @@
+132 strings; 4 not found verbatim in client page / route_contracts:
+ - id="H01-03" data-nav="The First Million™">
+ - Design sample · illustrative photography
+ - Design sample · illustrative photography
+ - Design sample · illustrative photography
+first-screen strings 45 missing in client: []

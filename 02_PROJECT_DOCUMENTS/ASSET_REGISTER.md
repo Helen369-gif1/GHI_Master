@@ -15,3 +15,18 @@
 ## Замена портретов (20.12.2026, 15:52)
 Файлы пользователя `03_DESIGN_REFERENCES/portrait-01…04.png` (1448×1086) уменьшены до 960×720 и сохранены как `04_WORKING_VERSIONS/stage-01/v3/assets/wall-person-1…4.jpg`. Порядок: 1 = portrait-04 (женщина европейской внешности), 2 = portrait-02, 3 = portrait-01, 4 = portrait-03. Подставлены на первых экранах H01 и P01 (populated, P01 no match) вместо concept-person-1…4.
 **Источник и права: не подтверждены** (пользователь не указал). Только закрытый design review, подпись «Design sample». concept-person-1…4 остаются на C02 и P02 (не менялись).
+
+## Кадры для v4 (20.12.2026, 16:15)
+`assets/v4/h05_big, h05_small, h08_tall, h08_small, h11_voice, p_a, p_b, p_c, p_d .jpg`: кадрирования тех же четырёх фото пользователя под разные формы. Права на фото не подтверждены, только закрытый design review («Design sample»). Фото домов и районов в пакете заказчика только 157×105 px, крупно их ставить нельзя: нужны новые снимки (запрос: H01-05/H01-10, 3:2, 2400 px по длинной стороне, мобильная версия 4:5, без элитной недвижимости).
+
+## v5 (20.12): кадры из PDF-концепта заказчицы
+- assets/v4/pdf_street.jpg, pdf_couple.jpg, pdf_porch.jpg — вырезаны из «GHI_Editorial_Design_Concept.pdf», 1024×~510 px, использованы как Design sample (H01 Why it matters, Solution, Voices; P01 полоса). Права и согласия не подтверждены; на 1440+ px картинка растянута — нужны оригиналы ≥2400 px, 3:2 / 2:1, мобильный кадр 4:5.
+
+## v6 (21.12): фото из GHI_Homepage_Visual_Concept.html
+- assets/v6/c01–c04 (портреты 1448×1086), c05–c09, c15 (сцены 1672–1800 px), c27 (портрет). Используются как Design sample («Illustrative photography»). Происхождение и права не подтверждены; перед публикацией заменить подтверждёнными.
+
+## Сборка v6 (21.12): фото владелицы в 05_WEBSITE/assets/img/
+- Источник: `04_WORKING_VERSIONS/assets_masters/h01/` (оригиналы не менялись). Слоты: ribbon-1…3, wall-1…4, why, solution, educators, first-responders, veterans, working-families, healthcare, seniors, collage-tall/small-1/small-2, progress, voices, gia, final-1…3. Каждый слот — 2 ширины JPG q85 (`<слот>-<ширина>.jpg`).
+- Слоты без файла владелицы: нет. Не использованы файлы: brick-townhouses-2400x1200, h01-band-courtyard, h01-solution-couple, h01-voices-porch, h01-why-street (прежние версии).
+- Подписи «Illustrative photography» / «Design sample» оставлены; права на фото не подтверждены.
+- logo.jpg, gia-avatar.jpg (из прежней сборки; 120 px).
