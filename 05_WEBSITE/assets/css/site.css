@@ -18,3 +18,5 @@
 .g-final-img img{width:100%;height:100%;min-width:0;object-fit:cover;object-position:50% 12%}
 .g-final-img img:nth-child(2){object-position:50% 0%}
 @media(max-width:900px){.g-final-img{height:clamp(150px,40vw,260px)}}
+/* logo (transparent PNG): keep proportions */
+.nav .shell>a:first-of-type img,.footgrid>div:first-child img{height:auto}
