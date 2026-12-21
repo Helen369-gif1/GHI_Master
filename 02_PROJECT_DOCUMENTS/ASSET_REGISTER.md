@@ -24,9 +24,4 @@
 
 ## v6 (21.12): фото из GHI_Homepage_Visual_Concept.html
 - assets/v6/c01–c04 (портреты 1448×1086), c05–c09, c15 (сцены 1672–1800 px), c27 (портрет). Используются как Design sample («Illustrative photography»). Происхождение и права не подтверждены; перед публикацией заменить подтверждёнными.
-
-## Сборка v6 (21.12): фото владелицы в 05_WEBSITE/assets/img/
-- Источник: `04_WORKING_VERSIONS/assets_masters/h01/` (оригиналы не менялись). Слоты: ribbon-1…3, wall-1…4, why, solution, educators, first-responders, veterans, working-families, healthcare, seniors, collage-tall/small-1/small-2, progress, voices, gia, final-1…3. Каждый слот — 2 ширины JPG q85 (`<слот>-<ширина>.jpg`).
-- Слоты без файла владелицы: нет. Не использованы файлы: brick-townhouses-2400x1200, h01-band-courtyard, h01-solution-couple, h01-voices-porch, h01-why-street (прежние версии).
-- Подписи «Illustrative photography» / «Design sample» оставлены; права на фото не подтверждены.
-- logo.jpg, gia-avatar.jpg (из прежней сборки; 120 px).
+- assets/v7/w02–w12 (из GHI_Global_Dream_Wall_Full_Mockup.html): Design sample, 1000–3000 px, права не подтверждены.

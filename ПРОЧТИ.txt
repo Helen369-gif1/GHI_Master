@@ -1,5 +1,5 @@
-GHI H01 v6 (тёплая концепция) — что делать
-1. Извлеките архив (Извлечь всё).
-2. Скопируйте папки 02_PROJECT_DOCUMENTS и 04_WORKING_VERSIONS в корень репозитория ghi_master, согласившись на замену файлов.
-3. Откройте 04_WORKING_VERSIONS/stage-01/v3/design/H01_v6.html (Live Server).
-4. Commit и push — только вы, в GitHub Desktop.
+GHI P01 v7
+1. Извлечь всё.
+2. Папки 02_PROJECT_DOCUMENTS и 04_WORKING_VERSIONS скопировать в корень репозитория ghi_master с заменой файлов.
+3. Открыть 04_WORKING_VERSIONS/stage-01/v3/design/P01_v7.html (Live Server).
+4. Commit и push делаете вы.
