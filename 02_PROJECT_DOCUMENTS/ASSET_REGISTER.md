@@ -25,3 +25,6 @@
 ## v6 (21.12): фото из GHI_Homepage_Visual_Concept.html
 - assets/v6/c01–c04 (портреты 1448×1086), c05–c09, c15 (сцены 1672–1800 px), c27 (портрет). Используются как Design sample («Illustrative photography»). Происхождение и права не подтверждены; перед публикацией заменить подтверждёнными.
 - assets/v7/w02–w12 (из GHI_Global_Dream_Wall_Full_Mockup.html): Design sample, 1000–3000 px, права не подтверждены.
+
+## P01 сборка (21.12.2026)
+Из `04_WORKING_VERSIONS/assets_masters/p01/` (оригиналы не тронуты) сделаны JPG q85 в `05_WEBSITE/assets/img/p01/`, по две ширины (srcset): hero-a…d (760/420), portrait-1…4 (720/400), inter-main (1400/800), inter-small-1/2 (940/600), voice (1400/800), org (2000/1000). Обрезка под пропорцию слота, лица в кадре. Все до 316 КБ. Права не подтверждены: подписи «Design sample» / «Illustrative photography» остаются.

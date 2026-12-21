@@ -26,3 +26,6 @@
 
 ## 21.12.2026 — H01 v6 (05_WEBSITE/index.html)
 Метод: видимый текст сборки (174 строки) сравнён программно с `01_CLIENT_SOURCE/.../design/H01.html` (169 строк). Не из клиентского источника: только служебные подписи к фото («Illustrative photography» ×6, «Illustrative portrait · not an actual beneficiary»). «Help One. Then Help Another.» совпадает (в сборке разбито тегом `<em>`). Убраны из клиентского: «View founding state», «Design reference index». Тексты из CC-42 не использованы. Калькулятор: $7,322 / $5,833 / $1,489 / $17,869 — совпало с financial_test_vectors.json (7322.42 / 5833.33 / 1489.09). Заглушки: «Page in design» (текст владелицы) + «Back to the homepage» (служебная ссылка, нет в источнике).
+
+## 21.12.2026 — P01 (05_WEBSITE/people/index.html)
+Метод: видимый текст сборки сравнён программно с `design/P01.html` клиента (по строкам). Совпадает всё, кроме: переносы строк в H1 и слогане (визуальные); временные тексты состояний/пагинации (CC-38); «Design sample» вместо «Design sample · not an actual supporter» (CC-41); подписи «Illustrative photography» (служебные); убраны «View founding state», developer-подпись, «Design reference index». Абзац первого экрана — клиентский (CC-43; макет v7 содержал другой текст). Доказательство: вывод скрипта сравнения в сессии; скриншоты в `04_WORKING_VERSIONS/stage-01/boards_v7/`.

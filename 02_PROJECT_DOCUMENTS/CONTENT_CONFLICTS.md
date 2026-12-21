@@ -449,3 +449,12 @@
 - Убраны служебные подписи заказчика («Design-only filters; production must query…» и «Design sample · not an actual supporter» заменена на «Design sample», как на принятом первом экране).
 - Ссылка «See an illustrative individual profile →» сохранена. Блок «Organizations and community leaders / Stand together.» из прототипа заказчика возвращён в P01-05 (без фото района).
 - Временные тексты пустого результата и пагинации (CC-38) сохранены. Заметка «Design review note» в P01_v4 убрана.
+
+## CC-43 — [закрыто 21.12.2026: оставлен клиентский текст] P01 v7: абзац первого экрана отличается от клиентского (21.12.2026)
+В макете `P01_v7.html` под слоганом стоял текст «Meet people who believe a better place to live should be within reach of more people.» — его нет в `P01.html` клиента. В сборке `05_WEBSITE/people/` взят клиентский текст: «Discover the individuals, leaders, businesses and communities choosing to stand together for more affordable housing.» (route_contracts.json даёт третий вариант: «Discover the people, leaders, organizations and communities standing behind Making Homes Affordable.»). Нужно решение: оставить клиентский текст или утвердить текст макета.
+## CC-44 — P01 сборка: прочие отличия от клиентского P01.html
+- «Explore the community ↓» — стрелка сохранена знаком в тексте (в макете её рисовал CSS).
+- Подписи «Illustrative photography» (интерлюдия, Add your voice, Stand together) — служебные, как в макете, нет у клиента; убрать/заменить после подтверждения прав на фото.
+- «Previous / 1 / Next», «No supporters match your search.», «Try fewer filters or a different search.», «Clear filters» — временные тексты CC-38.
+- Убраны служебные «View founding state», «Design reference index», developer-подпись фильтров (CC-39).
+- Мобильные (390×844, 320×568): портреты ниже сгиба — расхождение с Wall-first (правило 6), см. PROJECT_STATUS.
