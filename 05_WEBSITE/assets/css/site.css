@@ -20,3 +20,30 @@
 @media(max-width:900px){.g-final-img{height:clamp(150px,40vw,260px)}}
 /* logo (transparent PNG): keep proportions */
 .nav .shell>a:first-of-type img,.footgrid>div:first-child img{height:auto}
+
+/* sticky header: menu stays on screen while scrolling; anchors do not hide under it */
+.nav{position:sticky;top:0;z-index:60}
+html{scroll-padding-top:100px}
+@media(max-width:640px){html{scroll-padding-top:80px}}
+
+/* v7.1 — larger photo bands, more air (owner request 21.12.2026) */
+.g-ribbon{height:clamp(300px,40vw,600px);gap:clamp(12px,1.8vw,28px);padding:clamp(40px,5vw,80px) clamp(20px,5vw,96px);box-sizing:content-box}
+.g-impact .g-fig{height:clamp(320px,42vw,620px);margin-top:clamp(32px,4vw,56px)}
+.g-impact .g-actions{margin-top:clamp(28px,3vw,44px)}
+@media(max-width:900px){.g-ribbon{grid-template-columns:1fr;height:auto;padding:36px 20px}.g-ribbon .g-fig{aspect-ratio:4/3}}
+
+/* sticky header: menu stays on screen while scrolling; anchors do not hide under it */
+.nav{position:sticky;top:0;z-index:60}
+html{scroll-padding-top:100px}
+@media(max-width:640px){html{scroll-padding-top:80px}}
+
+/* adaptive header: transparent glass over content; text and background follow the surface under it (assets/js/nav.js) */
+.nav{transition:background-color .25s,color .25s,box-shadow .25s}
+.nav.is-stuck{background:rgba(11,23,36,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.nav.is-stuck.on-light{background:rgba(255,253,249,.9);color:#192836;box-shadow:0 1px 0 #d4c7b0}
+.nav.on-light .navlinks a,.nav.on-light summary{color:#192836}
+.nav.on-light .navlinks a.wall-nav{color:#80602f;border-bottom-color:#b99555}
+.nav.on-light .nav-wall-mobile{color:#80602f}
+.nav.on-light details[open]{background:#0b1724}
+.nav.on-light details[open] a,.nav.on-light details[open] summary{color:#fff}
+.nav.on-light details[open] a.wall-nav{color:#f0ce8d}
