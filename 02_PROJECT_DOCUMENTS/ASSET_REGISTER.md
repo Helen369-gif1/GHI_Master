@@ -41,3 +41,21 @@
 | «Voices of the Global Dream™» (замена voices-1400.jpg) | voices-embrace-1280.mp4 (528 КБ), voices-embrace-800.mp4 (199 КБ), voices-embrace-poster.jpg (142 КБ) | 1280×720 / 800 px | 8 с | нет |
 
 Права и источник не подтверждены. Фото в H01-05 и H01-13 оставлены без изменений.
+
+## Верхняя лента H01-03 (21.12.2026)
+Десять новых фото в `05_WEBSITE/assets/img/` заменили прежние в `div.g-ribbon[data-mq="left"]`. Высота всех 1000 px, не обрезаются. Права и источник не подтверждены.
+
+| № | Файл | Слот | Размер | Порядок |
+|---|---|---|---|---|
+| 1 | ribbon-top-01-children-yard.jpg | H01-03 | 1750×1000 | 1 |
+| 2 | ribbon-top-02-woman-portrait.jpg | H01-03 | 800×1000 | 2 |
+| 3 | ribbon-top-03-street-neighbors.jpg | H01-03 | 1600×1000 | 3 |
+| 4 | ribbon-top-04-woman-laughing.jpg | H01-03 | 520×1000 | 4 |
+| 5 | ribbon-top-05-family-walking.jpg | H01-03 | 1500×1000 | 5 |
+| 6 | ribbon-top-06-porch-friends.jpg | H01-03 | 1000×1000 | 6 |
+| 7 | ribbon-top-07-community-garden.jpg | H01-03 | 1500×1000 | 7 |
+| 8 | ribbon-top-08-old-friends.jpg | H01-03 | 1000×1000 | 8 |
+| 9 | ribbon-top-09-neighbors-fence.jpg | H01-03 | 1300×1000 | 9 |
+| 10 | ribbon-top-10-street-trees.jpg | H01-03 | 1000×1000 | 10 |
+
+Права и источник не подтверждены.
