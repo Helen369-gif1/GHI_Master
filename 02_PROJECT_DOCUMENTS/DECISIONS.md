@@ -95,3 +95,7 @@
 
 ## DEC-30 - палитра v6 приведена к дизайн-системе (21.12.2026)
 - По просьбе владелицы: зелёные и бирюзовые оттенки концепта убраны из v6.css. Используются токены клиента (navy #0B1724, ink #192836, gold #B99555, goldCTA #C6A468, ivory #F5F0E6, paper #FFFDF9) и принятые производные из DESIGN_SYSTEM_v0.2 (gold-light #E2C38A, gold-text #80602F, muted #52606A, navy-media #243848). Клиентский green #526B5C не использован. Две тёплые подложки (#EDE5D3 фон калькулятора, #E8DFCC подложка фото) и бордеры (#D9CFBA, #D0C4AA) - новые производные от ivory, нужна ваша проверка.
+
+## DEC-31 — подписи на фото убраны (21.12.2026)
+- По просьбе владелицы с H01 убраны все подписи на фотографиях: «Illustrative photography» (6), «Illustrative portrait · not an actual beneficiary» и «Design sample» на четырёх портретах Wall. Остались: плашка «DESIGN REVIEW · Illustrative portraits; not actual supporters» вверху, строка «Design concept portraits only; not actual supporters or endorsements.» под Wall (клиентская), `alt`-тексты.
+- Риск (CLAUDE.md, п. 3): сгенерированные лица без подписи допустимы только на закрытом ревью. Перед публичным запуском — подтвердить права или вернуть подписи/заменить фото. Права на фото по-прежнему не подтверждены.
