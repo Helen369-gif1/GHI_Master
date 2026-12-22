@@ -52,3 +52,15 @@ html{scroll-padding-top:100px}
 .g-video{display:block;width:100%;height:100%;object-fit:cover}
 #H01-06 .g-video{object-position:50% 50%}
 .g-voices .g-video{object-position:50% 30%}
+
+/* DEC-39: submenus (client colours and existing sizes only) */
+.nsub{position:relative;display:flex;align-items:center;gap:2px}
+.nsub-btn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:8px 3px}
+.nsub-list{display:none;position:absolute;top:100%;left:-14px;margin:0;padding:8px 0;list-style:none;background:#0b1724;border-top:2px solid #b99555;min-width:100%;z-index:70}
+.nsub:hover .nsub-list,.nsub:focus-within .nsub-list,.nsub.open .nsub-list{display:block}
+.nsub.dismissed .nsub-list{display:none}
+.navlinks .nsub-list a,.nav.on-light .navlinks .nsub-list a{display:block;padding:8px 14px;color:#fff}
+.nav.on-light .nsub-btn{color:#192836}
+.nav details .m-sub a{padding-left:20px}
+@media(max-width:1100px){.navlinks{gap:12px}.nsub-btn{padding:8px 1px}}
+.nav details[open]{position:absolute;right:10px;top:70px;background:#0b1724;padding:12px;z-index:70;max-height:calc(100vh - 90px);overflow-y:auto}

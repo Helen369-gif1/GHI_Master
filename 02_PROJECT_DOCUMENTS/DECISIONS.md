@@ -122,3 +122,23 @@
 - Ленты H01-03 и H01-13 строятся скриптом из `<template>` в разметке (10 кадров, разной ширины, одной высоты); без JS и при reduced-motion остаётся прежняя статичная лента из 3 фото. Размеры секций сохранены; полноширинные (боковые отступы убраны). На ≤900 px верхняя лента — одна строка вместо трёх фото друг под другом (иначе движение невозможно).
 - Движение: transform/opacity, работает только пока блок виден; пауза по кнопке (одна на всё непрерывное движение), по наведению (мышь) и при фокусе с клавиатуры. Параллакс и встречное движение колонок — только >900 px.
 - Первый экран H01 и P01 не анимируется и не скрывается.
+
+## DEC-39 — меню сайта (22.12.2026)
+- Слова владелицы: «Ничего из меню не выкидывай… Полностью давай все страницы, добавляй в список… Будет такая неполная страница, значит неполная страница. Все как у заказчика.»
+- Верхний ряд (как в прототипах и Master v3.1): Global Dream Wall · Our Mission · Our Solution · Our Impact · Get Involved · My GHI · Join the Movement.
+- Our Mission: Our Mission (/mission) · Our Story (/mission/story) · The Housing Challenge (/mission/challenge) · Our Vision & Philosophy (/mission/vision) · Leadership & Advisors (/mission/leadership).
+- Our Solution: Our Solution (/solution) · Glonari Homes (/solution/homes) · Meet Gia (/solution/gia) · Affordability Calculator (/solution/affordability) · GPA Qualification (/solution/qualification) · Housing FAQs (/solution/faq).
+- Our Impact: Impact Center (/impact) · Global Dream Map (/impact/map).
+- Get Involved: Get Involved (/get-involved) · Join the Movement (/join) · Explore Housing Opportunities (/get-involved/housing) · Partner With GHI (/partners) · Dream Benefactor Network (/benefactors).
+- Подвал: без изменений, как в прототипах.
+- Выпадающие списки — наше дополнение (у заказчика их нет); названия и адреса — по route_contracts и подвалу прототипов. Показать заказчику.
+- Неполные страницы из меню не убираются. Тексты для них не придумываются. M02–M05 и S03: нет HTML-макета и полного текста блоков. I02 по плану заказчика — Expansion 4, в меню есть.
+- Сделано: только запись решения. Меню на сайте не менялось.
+
+## DEC-40 — меню на сайте и новые страницы (22.12.2026)
+- Слова владелицы: если страницы индивидуальные и над дизайном можно поработать — пока не трогать; на остальных пяти — меню и только заголовок, вступление, кнопка, без выдуманного текста.
+- Выпадающие списки DEC-39 добавлены в шапку всех страниц.
+- Только заголовок, вступление, кнопка (route_contracts / PAGE_CONTENT, дословно): M02, M03, M04, M05, S03.
+- S06 Housing FAQs — страница с отдельным дизайном (DEC-32): пока такая же короткая, чтобы ссылка из меню работала; вопросы и ответы не добавлены, дизайн позже.
+- J08 Explore Housing Opportunities — шаблонная (образец J06): собрана по design/J08.html. Фото временное (ribbon-bottom-03): клиентский home.jpg всего 157×105.
+- Статус: на согласовании.

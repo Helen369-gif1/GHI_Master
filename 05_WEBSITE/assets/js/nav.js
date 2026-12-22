@@ -57,3 +57,35 @@
   window.addEventListener('load', queue);
   update();
 })();
+
+/* Submenus: button toggles, Esc and outside click close */
+(function () {
+  var subs = [].slice.call(document.querySelectorAll('.nsub'));
+  function set(s, open) {
+    s.classList.toggle('open', open);
+    s.querySelector('.nsub-btn').setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  subs.forEach(function (s) {
+    var btn = s.querySelector('.nsub-btn');
+    btn.addEventListener('click', function () {
+      var open = !s.classList.contains('open');
+      subs.forEach(function (o) { set(o, false); });
+      s.classList.toggle('dismissed', !open);
+      set(s, open);
+    });
+    s.addEventListener('mouseleave', function () { s.classList.remove('dismissed'); });
+    s.addEventListener('focusout', function (e) {
+      if (!s.contains(e.relatedTarget)) { s.classList.remove('dismissed'); set(s, false); }
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    subs.forEach(function (s) {
+      if (s.contains(document.activeElement)) s.querySelector('.nsub-btn').focus();
+      s.classList.add('dismissed'); set(s, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    subs.forEach(function (s) { if (!s.contains(e.target)) set(s, false); });
+  });
+})();
