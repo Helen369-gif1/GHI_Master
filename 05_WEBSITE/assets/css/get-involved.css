@@ -11,6 +11,7 @@ img{display:block}
 .gi-roles p,.gi-band p{margin:0 0 14px}
 .gi-top{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:stretch}
 .gi-feature img{aspect-ratio:3/2;object-position:50% 22%;margin-bottom:22px}
+.gi-feature .gi-video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#E8DFCC;margin-bottom:22px}
 .gi-feature h3{font-size:38px}
 .gi-side{display:flex;flex-direction:column;justify-content:space-between}
 .gi-row{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;padding:22px 0}

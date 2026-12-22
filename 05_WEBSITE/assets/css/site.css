@@ -64,3 +64,20 @@ html{scroll-padding-top:100px}
 .nav details .m-sub a{padding-left:20px}
 @media(max-width:1100px){.navlinks{gap:12px}.nsub-btn{padding:8px 1px}}
 .nav details[open]{position:absolute;right:10px;top:70px;background:#0b1724;padding:12px;z-index:70;max-height:calc(100vh - 90px);overflow-y:auto}
+
+/* DEC-42: menu look (owner reference 22.12) and current page */
+.nsub{padding:5px 0;border-bottom:2px solid transparent}
+.nsub-list{top:calc(100% + 8px);min-width:240px;padding:10px;background:#101f2e;border:1px solid #254354;border-radius:10px;box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.nsub-list::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.navlinks .nsub-list a,.nav.on-light .navlinks .nsub-list a{padding:12px 14px;border-left:2px solid transparent;border-radius:8px;white-space:nowrap;text-decoration:none}
+.nav .navlinks .nsub-list a:hover,.nav .navlinks .nsub-list a:focus-visible{color:#f0ce8d;background:rgba(255,255,255,.05)}
+.nav .navlinks a.wall-nav:not(.is-current){border-bottom-color:transparent}
+.nav .navlinks>a.is-current{color:#f0ce8d;border-bottom:2px solid #d6b879;padding:5px 0}
+.nav .nsub.is-current{border-bottom-color:#d6b879}
+.nav .nsub.is-current>a,.nav .nsub.is-current>.nsub-btn{color:#f0ce8d}
+.nav .navlinks .nsub-list a.is-current{color:#f0ce8d;border-left-color:#d6b879}
+.nav details[open] a.is-current{color:#f0ce8d;font-weight:bold;border-left:2px solid #d6b879;border-radius:8px;padding-left:10px}
+.nav.on-light .navlinks>a.is-current{color:#80602f;border-bottom-color:#b99555}
+.nav.on-light .nsub.is-current{border-bottom-color:#b99555}
+.nav.on-light .nsub.is-current>a,.nav.on-light .nsub.is-current>.nsub-btn{color:#80602f}
+body:has(.nav details[open]) .float-gia{visibility:hidden}

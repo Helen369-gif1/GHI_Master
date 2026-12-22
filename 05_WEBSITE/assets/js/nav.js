@@ -89,3 +89,28 @@
     subs.forEach(function (s) { if (!s.contains(e.target)) set(s, false); });
   });
 })();
+
+/* Current page: mark the menu item and its section */
+(function () {
+  function clean(p) { return p.replace(/index\.html$/, '').replace(/\/?$/, '/'); }
+  var here = clean(location.pathname);
+  var links = [].slice.call(document.querySelectorAll('.nav .navlinks a, .nav details a'));
+  var best = '';
+  links.forEach(function (a) {
+    var p = clean(a.pathname);
+    if (here.indexOf(p) === 0 && p.length > best.length) best = p;
+  });
+  /* supporter profiles belong to the Wall */
+  if (!best && here.indexOf('/supporters/') > -1) {
+    var wall = document.querySelector('.nav .navlinks a.wall-nav');
+    if (wall) best = clean(wall.pathname);
+  }
+  if (!best) return;
+  links.forEach(function (a) {
+    if (clean(a.pathname) !== best) return;
+    a.classList.add('is-current');
+    if (clean(a.pathname) === here) a.setAttribute('aria-current', 'page');
+    var s = a.closest('.nsub');
+    if (s) s.classList.add('is-current');
+  });
+})();
