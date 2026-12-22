@@ -9,8 +9,19 @@
 
   /* 2. slow documentary camera inside a fixed frame (continuous while visible) */
   .mo-on [data-mo-drift]{overflow:hidden}
-  .mo-on [data-mo-drift] img{animation:var(--mo-k,mo-zin) var(--mo-t,22s) ease-in-out var(--mo-p,0s) infinite alternate;animation-play-state:paused;will-change:scale,translate}
-  .mo-on [data-mo-drift].mo-live img{animation-play-state:running}
+  .mo-on [data-mo-drift] img{animation:var(--mo-k,mo-zin) var(--mo-t,22s) ease-in-out var(--mo-p,0s) infinite alternate;animation-play-state:paused}
+  .mo-on [data-mo-drift].mo-live img{animation-play-state:running;will-change:scale,translate}
+  /* Wall: 1.00-1.06 zoom, wider horizontal pan (scale 1.09, +-3.2% never exposes an edge: limit is 4.1%) */
+  @keyframes mo-z6in{from{scale:1}to{scale:1.06}}
+  @keyframes mo-z6out{from{scale:1.06}to{scale:1}}
+  @keyframes mo-panw{from{scale:1.09;translate:-3.2% 0}to{scale:1.09;translate:3.2% 0}}
+  .mo-on .p7-voice .ph img{transform-origin:50% 22%}   /* keep the couple's heads inside the frame while zooming */
+  @keyframes mo-zpar{from{scale:1.2}to{scale:1.26}}
+  /* Wall hero collage: clearly visible camera. scale 1.14 allows +-7% translate, we use +-4.5% */
+  @keyframes mo-hzin{from{scale:1}to{scale:1.13}}
+  @keyframes mo-hzout{from{scale:1.13}to{scale:1}}
+  @keyframes mo-hpanx{from{scale:1.12;translate:-4.5% 0}to{scale:1.12;translate:4.5% 0}}
+  @keyframes mo-hpany{from{scale:1.12;translate:0 -4.5%}to{scale:1.12;translate:0 4.5%}}
   @keyframes mo-zin{from{scale:1}to{scale:1.05}}
   @keyframes mo-zout{from{scale:1.06}to{scale:1}}
   @keyframes mo-panx{from{scale:1.07;translate:-1.6% 0}to{scale:1.07;translate:1.6% 0}}
@@ -18,10 +29,26 @@
 
   /* 3. panorama parallax (desktop only; .mo-par set by JS) */
   .mo-on [data-mo-par].mo-par{overflow:hidden}
-  .mo-on [data-mo-par].mo-par img{scale:1.1;translate:0 var(--mo-y,0px);will-change:translate}
+  .mo-on [data-mo-par].mo-par img{scale:1.2;translate:0 var(--mo-y,0px);will-change:translate}
 
   /* 4. Wall hero: two columns drift in opposite directions on scroll */
   .mo-on .p7-coll .col{translate:0 var(--mo-cy,0px);will-change:translate}
+  .mo-on .p7-coll .cap{translate:0 var(--mo-cap,0px)}
+
+  /* Wall gallery: hover zoom to 1.05 (cards themselves never move) and quiet hover on the two tiles */
+  @media (hover:hover){
+    .p7-pr .im img{transition:transform .8s cubic-bezier(.22,.61,.36,1)}
+    .mo-on .p7-pr:hover .im img,.mo-on a.p7-pr:focus-visible .im img{transform:scale(1.05)}
+    .p7-tile{transition:background-color .45s ease,filter .45s ease}
+    .p7-tile b,.p7-tile strong,.p7-tile span{transition:transform .45s cubic-bezier(.22,.61,.36,1),color .45s ease}
+    .mo-on .p7-tile:hover b{transform:translateY(-4px)}
+    .mo-on .p7-tile.alt:hover b{transform:translate(3px,-4px)}
+    .mo-on .p7-tile:hover span{transform:translateY(2px)}
+  }
+  .p7-pager a,.p7-pager span{transition:color .3s,background-color .3s,border-color .3s}
+  /* filters / pagination: the grid or message fades in softly instead of snapping */
+  .mo-on .mo-swap{animation:mo-swap .5s cubic-bezier(.22,.61,.36,1)}
+  @keyframes mo-swap{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
   /* 5. photo ribbons: continuous, constant speed, seamless (two identical sets, -50% = one set) */
   .g-mq{position:relative;overflow:hidden;display:block}
@@ -40,6 +67,7 @@
   html.mo-paused .g-mq-track,html.mo-paused [data-mo-drift] img{animation-play-state:paused!important}
   .mo-ctl{position:absolute;right:12px;bottom:12px;z-index:2;width:34px;height:34px;padding:0;border:1px solid rgba(245,240,230,.55);background:rgba(11,23,36,.55);color:#F5F0E6;cursor:pointer;opacity:.6;transition:opacity .25s,background-color .25s;display:grid;place-items:center}
   .mo-ctl:hover,.mo-ctl:focus-visible,.g-mq:hover .mo-ctl,.g-mq:has(:focus-visible) .mo-ctl{opacity:1;background:rgba(11,23,36,.85)}
+  .mo-ctl-fixed{position:fixed;left:16px;bottom:16px;z-index:60;width:40px;height:40px}
   .mo-ctl:focus-visible{outline:2px solid #C6A468;outline-offset:2px}
   .mo-ctl i{display:block;width:10px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}
   .mo-ctl[aria-pressed="true"] i{width:0;height:0;border-left:11px solid currentColor;border-right:0;border-top:7px solid transparent;border-bottom:7px solid transparent}
@@ -58,5 +86,5 @@
   .mo-on .g-steps.mo-line{border-left-color:transparent}
   .mo-on .g-steps.mo-line::after{left:-1px;right:auto;top:0;bottom:0;width:1px;height:auto;transform:scaleY(0);transform-origin:center top}
   .mo-on .g-steps.mo-line.mo-in::after{transform:none}
-  .mo-on .p7-coll .col{translate:none}
+  .mo-on .p7-coll .col,.mo-on .p7-coll .cap{translate:none}
 }

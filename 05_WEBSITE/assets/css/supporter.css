@@ -1,0 +1,8 @@
+/* P02 Supporter Profile — client layout; only additions: Gia prompt, no gold bar on card, avatar crop */
+.idcard{border-top:0}
+.idcard img{width:75px;height:75px;border-radius:50%;object-fit:cover;object-position:50% 38%;margin-bottom:8px}
+.profile img:first-child{object-position:50% 30%}
+.p-gia{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:center;margin-top:44px;max-width:520px}
+.p-gia img{width:56px;height:56px;object-fit:cover;object-position:50% 15%}
+.p-gia p{margin:0 0 4px;font:20px/1.35 Georgia,serif}
+@media(max-width:1000px){.profile img:first-child{max-height:360px}}

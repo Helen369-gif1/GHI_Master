@@ -1,0 +1,117 @@
+/* join.css — J02 Join the Movement & Pledge (warm concept, DEC-27).
+   Colours and sizes: design system v0.2 only. Nothing here sends or saves data. */
+.j{--paper:#fffdf9;--ivory:#f5f0e6;--ink:#192836;--navy:#0b1724;--gold:#b99555;--gold-text:#80602f;--line:#d4c7b0;--field:#8e9396;--err:#8a2d1f;--green:#526b5c;background:var(--ivory);color:var(--ink)}
+
+/* ---- design-review controls (closed review only) ---- */
+.j-review{background:#efe1c3;color:#412f18;font-size:14px;border-bottom:1px solid var(--line)}
+.j-review summary{cursor:pointer;padding:8px 44px;max-width:1280px;margin:auto;font-weight:bold}
+.j-review .j-rv-body{max-width:1280px;margin:auto;padding:4px 44px 14px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-start}
+.j-review fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}
+.j-review legend{font-weight:bold;padding:0;margin-bottom:6px}
+.j-review label{display:inline-flex;align-items:center;gap:8px;min-height:32px}
+.j-review input{width:18px;height:18px}
+html[data-jhl] [data-t="w"]{background:#efe1c3;outline:1px dashed #8b5f18;outline-offset:2px}
+html[data-jhl] [data-mod]{position:relative}
+html[data-jhl] [data-mod]::before{content:attr(data-mod);display:block;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#412f18;background:#efe1c3;border:1px dashed #8b5f18;padding:2px 8px;margin-bottom:10px;width:max-content;max-width:100%}
+
+/* ---- hero ---- */
+.j-hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);background:var(--navy);color:#fff;min-height:640px}
+.j-hero .eyebrow{color:var(--gold-light)}
+.j-hero h1{color:#fff}
+.j-lead{margin:0 0 28px;max-width:30em;font-size:20px;line-height:1.6;color:#e9e5dc}
+.j-hero-txt{padding:clamp(48px,6vw,88px) 56px clamp(48px,6vw,88px) max(44px,calc((100vw - 1192px)/2));display:flex;flex-direction:column;justify-content:center}
+.j-hero h1{font-size:clamp(40px,4.9vw,70px);max-width:9.5em;margin-bottom:.5em}
+.j-actions{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;margin-top:8px}
+.j-hero-ph{position:relative;min-height:520px;background:var(--navy)}
+.j-hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;display:block}
+.j-card{position:absolute;left:-72px;bottom:84px;margin:0;max-width:390px;background:var(--paper);padding:22px 26px;font:22px/1.35 Georgia,serif;color:var(--ink);box-shadow:0 14px 36px #0b172418}
+
+/* ---- pledge + form ---- */
+.j-sec{background:var(--paper);padding:clamp(48px,6vw,88px) 0}
+.j-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,96px);align-items:start}
+.j-pledge{position:sticky;top:112px}
+.j-pledge .eyebrow{margin-bottom:22px}
+.j-quote{margin:0;padding:0}
+.j-quote p{margin:0}
+.j-p1{display:block;font:clamp(30px,3.4vw,48px)/1.16 Georgia,serif;color:var(--ink);margin-bottom:24px}
+.j-p2{display:block;font-size:20px;line-height:1.6;color:var(--ink);max-width:34em}
+.j-gia{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:center;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.j-gia img{width:56px;height:64px;object-fit:cover;object-position:50% 15%;border-radius:2px;display:block}
+.j-gia p{margin:0 0 2px;font:20px/1.35 Georgia,serif}
+.j-gia .secondary{padding:4px 0}
+
+.j-form{background:var(--paper);border:1px solid var(--line);padding:clamp(24px,3.4vw,48px);box-shadow:0 12px 35px #0b17240d;scroll-margin-top:110px}
+.j-form h2{font-size:clamp(28px,2.6vw,36px);margin:0 0 28px}
+.j-mod+.j-mod{border-top:1px solid var(--line);margin-top:30px;padding-top:30px}
+.j-two{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.j-field{margin:0 0 18px}
+.j-field:last-child{margin-bottom:0}
+.j-field label{display:block;font-weight:bold;font-size:14px;margin-bottom:6px}
+.j-field input{width:100%;min-height:48px;padding:10px 12px;font:16px Arial,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--field);border-radius:4px}
+.j-check{display:flex;gap:14px;align-items:flex-start;padding:8px 0;min-height:44px}
+.j-check input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--green)}
+.j-check label{font-size:16px;line-height:1.5;padding-top:1px}
+.j-check label a{font-weight:bold}
+.j-radios{border:0;margin:0 0 10px;padding:0}
+.j-radios legend{font-weight:bold;font-size:14px;padding:0;margin-bottom:6px}
+.j-cta{margin-top:34px}
+.j-join{font-size:18px;padding:16px 34px;min-height:56px}
+.j-note{margin:18px 0 0;color:#52606a;font-size:14px;line-height:1.5}
+
+/* states */
+.j-summary,.j-unavail,.j-load,.j-err{display:none}
+.j-err{color:var(--err);font-size:14px;margin:6px 0 0}
+.j-summary{border:1px solid var(--err);background:#faf0ee;color:var(--ink);padding:14px 18px;margin:0 0 28px;font-size:16px}
+.j-load{align-items:center;gap:16px;margin:0 0 28px;font-weight:bold;flex-wrap:wrap}
+.j-bar{flex:1 1 160px;max-width:260px;height:6px;background:#ddd5c7;position:relative;overflow:hidden}
+.j-bar::after{content:"";position:absolute;inset:0 auto 0 0;width:40%;background:var(--green);animation:jbar 1.4s ease-in-out infinite}
+@keyframes jbar{0%{left:-40%}100%{left:100%}}
+.j-unavail{padding:6px 0}
+.j-unavail h3{margin:0 0 10px}
+
+html[data-jstate="loading"] .j-load{display:flex}
+html[data-jstate="loading"] .j-body{opacity:.55;pointer-events:none}
+html[data-jstate="loading"] .j-join{pointer-events:none;background:#ddd5c7;border-color:#ddd5c7;color:#52606a}
+html[data-jstate="error"] .j-summary{display:block}
+html[data-jstate="error"] .j-err{display:block}
+html[data-jstate="error"] .j-field input:not(:focus){border-color:var(--err)}
+html[data-jstate="error"] .j-check input[required]{outline:2px solid var(--err);outline-offset:1px}
+html[data-jstate="unavailable"] .j-unavail{display:block}
+html[data-jstate="unavailable"] .j-body{display:none}
+
+/* ---- J02-05 verification ---- */
+.j-next{margin-top:36px;padding-top:26px;border-top:1px solid var(--line)}
+.j-next h3{font:bold 12px/1.4 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin:0 0 18px}
+.j-steps{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px}
+.j-steps li{font:20px/1.3 Georgia,serif;color:#52606a}
+.j-steps li[aria-current="step"]{color:var(--ink)}
+.j-next p{margin:0;font-size:16px;max-width:40em}
+
+/* ---- Wall band ---- */
+.j-wall{background:#e8dfcc}
+.j-wallband{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;padding-top:34px;padding-bottom:34px}
+.j-wallband h2{font-size:clamp(24px,2.6vw,32px);margin:0 0 .25em}
+.j-wallband p{margin:0;font-size:16px}
+
+/* ---- responsive ---- */
+@media(max-width:1000px){
+.j-review summary,.j-review .j-rv-body{padding-left:24px;padding-right:24px}
+.j-hero{grid-template-columns:1fr;min-height:0}
+.j-hero-txt{padding:44px 24px 36px}
+.j-hero h1{max-width:none}
+.j-hero-ph{min-height:0;aspect-ratio:4/3}
+.j-hero-ph{display:block;aspect-ratio:4/3}
+.j-hero-ph img{position:absolute;inset:0}
+.j-grid{grid-template-columns:1fr;gap:40px}
+.j-pledge{position:static}
+.j-form{scroll-margin-top:84px}
+}
+@media(max-width:640px){
+.j-sec{padding:44px 0}
+.j-two{grid-template-columns:1fr}
+.j-form{padding:22px 20px}
+.j-join{width:100%}
+.j-gia{grid-template-columns:48px 1fr}
+.j-gia img{width:48px;height:56px}
+}
+@media(prefers-reduced-motion:reduce){.j-bar::after{animation:none;width:100%;left:0;background:var(--green);opacity:.5}}

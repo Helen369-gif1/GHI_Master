@@ -15,19 +15,23 @@
   /* ---------- config ---------- */
   /* R reveal once · P parallax · D drift: [kind, seconds, phase seconds] */
   var singles = [
-    ['.g-visual', 'R', ['zin', 24, 0]],
+    ['.g-visual', 'RP', ['zpar', 24, 0]],            /* parallax + slow zoom (headroom: scale never below 1.14) */
     ['.g-solution-grid > .g-fig', 'R', ['zout', 22, -7]],
     ['.g-voices .g-layout > .g-fig', 'R', ['zin', 25, -12]],
     ['.g-gia .g-fig', 'R'],
-    ['.g-impact .g-wrap > .g-fig', 'RP'],
-    ['.p7-inter .p7-ig .m', 'R', ['zin', 22, -4]],
-    ['.p7-voice .ph', 'R', ['zin', 25, -9]],
-    ['.p7-op', 'RP'],
+    ['.g-impact .g-wrap > .g-fig', 'R', ['panw', 30, -10]],   /* children: slow horizontal pan, same as Stand Together on the Wall page */
+    ['.p7-coll .a', '', ['hzin', 14, -2]],            /* Wall hero: each frame has its own quiet camera */
+    ['.p7-coll .b', '', ['hpany', 15, -5]],
+    ['.p7-coll .c', '', ['hpanx', 12, -3]],
+    ['.p7-coll .d', '', ['hzout', 14, -8]],
+    ['.p7-inter .p7-ig .m', 'R', ['z6in', 25, -8]],   /* big collage: 1.00-1.06, 25 s */
+    ['.p7-voice .ph', 'R', ['z6in', 18, -6]],         /* Add your voice: 1.00-1.06, 18 s */
+    ['.p7-op', 'R', ['panw', 30, -10]],               /* Stand together: slow horizontal pan, 30 s */
     ['.g-ribbon', 'R'], ['.g-final-img', 'R']
   ];
   var drifts = [  /* items of asymmetric collages: each its own motion, length and phase */
     ['.g-collage > .g-fig', [['pany', 23, -6], ['zout', 19, -2], ['panx', 25, -11]]],
-    ['.p7-ig .two > div', [['panx', 19, -3], ['zout', 24, -13]]]
+    ['.p7-ig .two > div', [['panw', 15, -4], ['z6out', 20, -12]]]  /* top right: horizontal, 15 s; bottom right: 1.06-1.00, 20 s */
   ];
   var groups = [['.g-collage', '.g-fig'], ['#pr-grid', '.p7-pr, .p7-tile'], ['.p7-ig', '.m, .two > div']];
 
@@ -103,6 +107,7 @@
       b.setAttribute('aria-label', p ? 'Play photo motion' : 'Pause photo motion');
     });
     videos.forEach(syncVideo);
+    colsTarget();
   }
   function addCtl(host) {
     var b = document.createElement('button');
@@ -152,6 +157,22 @@
     v.parentNode.style.position = v.parentNode.style.position || 'relative';
   });
 
+  /* ---------- page-level pause control (pages without ribbons/videos still need a way to stop the motion) ---------- */
+  if (!ctls.length && $$('[data-mo-drift]').length) {
+    addCtl(document.body);
+    ctls[0].classList.add('mo-ctl-fixed');
+  }
+
+  /* ---------- Wall: soft fade when filters / pagination swap the grid ---------- */
+  ['pr-grid', 'pr-nomatch'].forEach(function (id) {
+    var el = document.getElementById(id); if (!el) return;
+    new MutationObserver(function () {
+      if (el.hidden) return;
+      el.classList.remove('mo-swap'); void el.offsetWidth; el.classList.add('mo-swap');
+    }).observe(el, { attributes: true, attributeFilter: ['hidden'], childList: true });
+    el.addEventListener('animationend', function (e) { if (e.target === el) el.classList.remove('mo-swap'); });
+  });
+
   /* ---------- scroll-linked: panorama parallax + Wall hero columns ---------- */
   var cols = $$('.p7-coll .col'), ticking = false, scrollOn = false;
   function frame() {
@@ -160,19 +181,33 @@
       var r = n.getBoundingClientRect();
       if (r.bottom < 0 || r.top > vh) return;
       var k = ((r.top + r.height / 2) - vh / 2) / (vh / 2 + r.height / 2);
-      n.style.setProperty('--mo-y', (-k * r.height * 0.04).toFixed(1) + 'px');
+      n.style.setProperty('--mo-y', (-k * r.height * 0.09).toFixed(1) + 'px');   /* +-9% of frame height; scale 1.2 allows 10% */
     });
-    if (cols.length) {                         /* depth: left column faster, opposite directions */
-      var y = Math.min(Math.max(window.pageYOffset, 0), 520);
-      cols[0].style.setProperty('--mo-cy', (-y * 0.05).toFixed(1) + 'px');
-      if (cols[1]) cols[1].style.setProperty('--mo-cy', (y * 0.02).toFixed(1) + 'px');
-    }
+    colsTarget();
+  }
+  /* Wall hero: left column rises, right column sinks, up to COL_MAX px, eased toward the scroll target */
+  var COL_MAX = 34, colCur = [0, 0], colTgt = [0, 0], colLoop = false;
+  function colsTarget() {
+    if (!cols.length) return;
+    var k = root.classList.contains('mo-paused') || mqM.matches ? 0 : Math.min(Math.max(window.pageYOffset, 0), 600) / 600;
+    colTgt = [-COL_MAX * k, COL_MAX * k];
+    if (!colLoop) { colLoop = true; requestAnimationFrame(colStep); }
+  }
+  function colStep() {
+    var busy = false;
+    cols.slice(0, 2).forEach(function (c, i) {
+      var d = colTgt[i] - colCur[i];
+      if (Math.abs(d) > 0.05) { colCur[i] += d * 0.12; busy = true; } else colCur[i] = colTgt[i];
+      c.style.setProperty('--mo-cy', colCur[i].toFixed(2) + 'px');
+    });
+    cols[0].parentNode.style.setProperty('--mo-cap', Math.max(colCur[1], 0).toFixed(2) + 'px');   /* caption follows the sinking column */
+    if (busy) requestAnimationFrame(colStep); else colLoop = false;
   }
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
   function setScroll() {
     var on = !mqM.matches;
     pars.forEach(function (n) { n.classList.toggle('mo-par', on); if (!on) n.style.removeProperty('--mo-y'); });
-    if (!on) cols.forEach(function (c) { c.style.removeProperty('--mo-cy'); });
+    if (!on) { cols.forEach(function (c) { c.style.removeProperty('--mo-cy'); }); colCur = [0, 0]; colTgt = [0, 0]; }
     if (on && !scrollOn) window.addEventListener('scroll', onScroll, { passive: true });
     if (!on && scrollOn) window.removeEventListener('scroll', onScroll);
     scrollOn = on; if (on) frame();

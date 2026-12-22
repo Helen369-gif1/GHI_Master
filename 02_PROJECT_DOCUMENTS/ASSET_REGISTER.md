@@ -77,3 +77,16 @@
 | 10 | ribbon-bottom-10-neighborhood-picnic.jpg | H01-13 | 1632×960 | 10 |
 
 Права и источник не подтверждены.
+
+## Видео Wall (P01, слот `.p7-inter` → `.p7-ig .m`) — 22.12.2026
+| Файл | Назначение |
+|---|---|
+| assets/video/wall-children-1280.mp4 | широкие экраны |
+| assets/video/wall-children-800.mp4 | телефон (до 700 px) |
+| assets/video/wall-children-poster.jpg | заставка 1280×720 |
+
+Проигрывается один раз при появлении блока (video-once.js), без звука и цикла. Фото inter-main-* сохранены. Права на видео не подтверждены.
+
+Цикл без скачка (22.12.2026): wall-children-loop-1280.mp4, wall-children-loop-800.mp4, wall-children-loop-poster.jpg — те же кадры, 6 с, последние 2 с плавно переходят в начало (ffmpeg xfade). Используются на /people/ вместо wall-children-*; оригиналы сохранены. Права не подтверждены.
+
+Видео «пара на крыльце» (22.12.2026), слот P01-05 (/people/, «Add your voice»): assets/video/wall-couple-1280.mp4, wall-couple-800.mp4, wall-couple-poster.jpg (1280×720). Заменяет фото voice-1400.jpg в .p7-voice .ph (voice-*.jpg сохранены). Скрипт video-replay.js: проигрывается один раз при каждом появлении блока, при уходе — пауза и возврат к первому кадру; без звука и цикла. Права на видео не подтверждены.

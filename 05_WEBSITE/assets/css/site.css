@@ -10,8 +10,8 @@
 .g-eyebrow,.g-small,.g-tag,.g-note,.g .disclaimer,.g .results .small,.g .results #capital,.g-step p{font-size:14px!important}
 @media(max-width:900px){.g-tag{white-space:normal;max-width:calc(100% - 24px)}}
 /* No round elements (CLAUDE.md rule 9; DEC-24): floating "Ask Gia" button and avatar are rectangles */
-.float-gia{border-radius:2px!important}
-.float-gia img{border-radius:0!important;width:32px!important;height:40px!important;object-position:50% 15%}
+.float-gia{border-radius:35px!important}
+.float-gia img{border-radius:50%!important;width:38px!important;height:38px!important;object-position:50% 15%}
 .wall-empty .empty-slots span{border-radius:0!important}
 /* H01-13 strip: equal columns, taller, heads kept in frame (owner note 21.12) */
 .g-final-img{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;height:clamp(200px,28vw,400px)}

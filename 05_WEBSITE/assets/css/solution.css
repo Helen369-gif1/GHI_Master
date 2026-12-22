@@ -1,0 +1,6 @@
+/* S01/S02 — client layout; additions: Gia prompt (contract text) and no gold bars on pillars */
+.pillar{border-top:0;padding-top:0}
+.pillar img{object-position:50% 40%}
+.s-gia{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:center;max-width:560px}
+.s-gia img{width:56px;height:56px;object-fit:cover;object-position:50% 15%}
+.s-gia p{margin:0 0 4px;font:20px/1.35 Georgia,serif}

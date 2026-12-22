@@ -59,6 +59,7 @@ background:var(--paper);color:var(--ink);font:16px/1.6 Arial,sans-serif}
 /* voice */
 .p7-voice{background:var(--navy);color:#fff;display:grid;grid-template-columns:53.47% minmax(0,1fr)}
 .p7-voice .ph{position:relative;min-height:500px}.p7-voice .ph img{position:absolute;inset:0;object-position:50% 36%}
+.p7-voice .ph .p7-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
 .p7-voice .tg{position:absolute;bottom:12px;left:18px;background:rgba(11,23,36,.85);color:#fff;padding:4px 8px;font-size:14px}
 .p7-voice .cp{padding:64px 7vw 56px 64px;align-self:center}
 .p7-voice .eb{color:var(--gl)}
@@ -116,3 +117,5 @@ background:var(--paper);color:var(--ink);font:16px/1.6 Arial,sans-serif}
 .p7-op img{width:100%;height:auto!important;object-fit:contain;display:block}
 @media(max-width:700px){.p7-op{aspect-ratio:auto!important}}
 .p7-voice .ph img{object-position:50% 0%!important}
+
+.p7-ig .m .p7-video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
