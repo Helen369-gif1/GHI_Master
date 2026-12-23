@@ -1,0 +1,84 @@
+/* campaign.css — C02 The First Million. Scoped with c2- prefix; nothing here affects other pages. */
+
+/* 1. Hero: headline left, goal number right (navy) */
+.c2-hero{padding:clamp(48px,6vw,84px) 0}
+.c2-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.c2-hero-text h1{font-size:clamp(40px,5vw,72px);letter-spacing:-.02em;margin-bottom:20px}
+.c2-hero-text .lead{font-size:clamp(17px,1.5vw,20px);color:#e5e1d9;max-width:520px;margin-bottom:26px}
+.c2-goal{border-left:1px solid rgba(198,164,104,.55);padding-left:clamp(24px,4vw,64px);text-align:center}
+.c2-num{display:block;font:bold clamp(52px,6.7vw,96px)/1 Georgia,serif;letter-spacing:-.02em;color:#C6A468;white-space:nowrap}
+.c2-status{margin:14px 0 22px;font:clamp(16px,1.6vw,21px)/1.35 Georgia,serif;color:#F5F0E6;text-transform:none;letter-spacing:0}
+.c2-belief{margin:0;padding-top:20px;border-top:1px solid rgba(198,164,104,.55);font:italic clamp(20px,2vw,28px)/1.3 Georgia,serif;color:#F5F0E6}
+
+/* 2. Panorama */
+.c2-pano{background:var(--navy)}
+.c2-pano-fig{position:relative;margin:0;aspect-ratio:21/9;overflow:hidden;background:#243848}
+.c2-pano-fig img,.c2-pano-fig video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.c2-pano-fig video{background:#243848}
+.c2-pano-btn{position:absolute;right:16px;bottom:16px;z-index:2;width:42px;height:42px;padding:0;border:1px solid rgba(245,240,230,.7);border-radius:50%;background:rgba(11,23,36,.62);color:#F5F0E6;cursor:pointer;display:grid;place-items:center}
+.c2-pano-btn:hover{background:rgba(11,23,36,.88)}
+.c2-pano-btn:focus-visible{outline:3px solid #C6A468;outline-offset:3px}
+.c2-pano-btn i{display:block;width:12px;height:14px;border-left:4px solid currentColor;border-right:4px solid currentColor}
+.c2-pano-btn[aria-pressed="true"] i{width:0;height:0;border-left:13px solid currentColor;border-right:0;border-top:8px solid transparent;border-bottom:8px solid transparent}
+@media(max-width:700px){.c2-pano-fig{aspect-ratio:16/9}}
+
+/* 3. People collage: asymmetric, not the Wall grid */
+.c2-people{padding:clamp(48px,6vw,88px) 0 clamp(28px,3vw,40px)}
+.c2-collage{display:grid;grid-template-columns:3fr 3.2fr 2.4fr 2.2fr;grid-template-rows:clamp(190px,22vw,300px) clamp(190px,22vw,300px);gap:12px}
+.c2-collage figure{margin:0;overflow:hidden;background:#E8DFCC;min-width:0;min-height:0}
+.c2-collage img{display:block;width:100%;height:100%;object-fit:cover}
+.c2-a{grid-column:1;grid-row:1/3}.c2-b{grid-column:2;grid-row:1}.c2-c{grid-column:3/5;grid-row:1}
+.c2-d{grid-column:2;grid-row:2}.c2-e{grid-column:3;grid-row:2}
+.c2-a img{object-position:50% 20%}.c2-b img{object-position:50% 30%}.c2-c img{object-position:50% 35%}.c2-d img{object-position:50% 25%}.c2-e img{object-position:50% 30%}
+.c2-invite{grid-column:4;grid-row:2;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(16px,2vw,28px);background:var(--green);color:#fff;text-decoration:none}
+.c2-invite strong{font:normal clamp(22px,2.6vw,38px)/1.1 Georgia,serif}
+.c2-invite span{align-self:flex-start;padding-top:14px;border-top:1px solid #C6A468;font:clamp(15px,1.3vw,18px)/1.3 Georgia,serif;color:#F5F0E6}
+.c2-invite:hover span{text-decoration:underline;text-underline-offset:5px}
+.c2-invite:focus-visible{outline:3px solid #8b5f18;outline-offset:4px}
+.c2-note{margin:14px 0 0;text-align:center;font-size:13px;color:#52606a}
+@media(max-width:760px){
+ .c2-collage{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:minmax(0,auto);gap:8px}
+ .c2-collage figure,.c2-invite{min-height:0}
+ .c2-a{grid-column:1;grid-row:1/3;aspect-ratio:auto}
+ .c2-b{grid-column:2;grid-row:1;aspect-ratio:5/4}
+ .c2-d{grid-column:2;grid-row:2;aspect-ratio:5/4}
+ .c2-c{grid-column:1/3;grid-row:3;aspect-ratio:16/9}
+ .c2-e{grid-column:1;grid-row:4;aspect-ratio:1/1}
+ .c2-invite{grid-column:2;grid-row:4}
+}
+
+/* 4. Global Dream Wall: sage band, photo left, text right */
+.c2-wall{background:#DCE0DA;background:color-mix(in srgb,#526B5C 20%,#FFFDF9);padding:clamp(40px,5vw,72px) 0}
+.c2-wall-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.c2-wall-fig{margin:0;overflow:hidden;aspect-ratio:4/3;background:#E8DFCC}
+.c2-wall-fig img{display:block;width:100%;height:100%;object-fit:cover}
+.c2-wall-text h2{font-size:clamp(30px,3.4vw,50px);margin-bottom:16px}
+.c2-wall-text p{font-size:clamp(16px,1.4vw,19px);max-width:440px;margin-bottom:12px}
+.c2-wall-text .secondary{color:#2f4a38;font:bold clamp(17px,1.5vw,20px) Georgia,serif}
+@media(max-width:760px){.c2-wall-grid{grid-template-columns:1fr}}
+
+/* 5. Gia: compact, original portrait */
+.c2-gia{padding:clamp(36px,4vw,56px) 0}
+.c2-gia-row{display:grid;grid-template-columns:clamp(150px,22vw,300px) 1fr;gap:clamp(20px,4vw,52px);align-items:center}
+.c2-gia-row img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%}
+.c2-gia-row>div{border-left:1px solid #B99555;padding-left:clamp(20px,3vw,40px)}
+.c2-gia-row p{margin:0 0 10px;font:clamp(22px,2.4vw,32px)/1.25 Georgia,serif}
+@media(max-width:560px){.c2-gia-row{grid-template-columns:96px 1fr;gap:16px}.c2-gia-row>div{padding-left:16px}.c2-gia-row p{font-size:20px}}
+
+/* Hero: tablet and phone */
+@media(max-width:860px){
+ .c2-hero-grid{grid-template-columns:1fr;gap:28px}
+ .c2-goal{border-left:0;padding-left:0;border-top:1px solid rgba(198,164,104,.55);padding-top:26px;text-align:left}
+ .c2-num{font-size:clamp(48px,15vw,110px)}
+}
+
+/* Motion: only when the visitor has not asked for reduced motion; JS adds the starting classes */
+@media(prefers-reduced-motion:no-preference){
+ .c2-num{animation:c2-fade .9s ease-out both}
+ @keyframes c2-fade{from{opacity:0}to{opacity:1}}
+ .c2-pre{opacity:0;transform:scale(.97)}
+ .c2-collage>*{transition:opacity .7s ease-out,transform .7s ease-out}
+ .c2-collage.c2-noanim>*{transition:none}
+ .c2-wall-fig.c2-zoom img{animation:c2-zoom 10s ease-out forwards}
+ @keyframes c2-zoom{from{transform:scale(1)}to{transform:scale(1.035)}}
+}
