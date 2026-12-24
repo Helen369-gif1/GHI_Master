@@ -1,0 +1,41 @@
+/* affordability.css — S04 Housing Affordability Calculator (s4- prefix). Entrance classes come from mission.css/mission.js. */
+.s4-hero{padding:clamp(48px,6vw,88px) 0 clamp(56px,6vw,96px)}
+.s4-hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,80px);align-items:center}
+.s4-hero h1{font-size:clamp(40px,5.4vw,80px);line-height:1.04;letter-spacing:-.028em;margin:0 0 clamp(18px,2vw,28px)}
+.s4-hero .lead{color:#e5e1d9;max-width:620px;margin:0;font-size:clamp(17px,1.5vw,20px)}
+.s4-photo{margin:0;aspect-ratio:4/3;overflow:hidden;background:#243848;box-shadow:0 30px 60px -34px #000a}
+.s4-photo img{display:block;width:100%;height:100%;object-fit:cover}
+
+.s4-calc{background:var(--paper);padding:clamp(48px,6vw,96px) 0}
+.s4-calc form.calculator{margin:0;padding:0;background:none;border:0;box-shadow:none;border-radius:0}
+.s4-calc .split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:0;align-items:stretch;border-radius:6px;box-shadow:0 30px 60px -36px #0b172466}
+.s4-inputs{background:#fff;padding:clamp(28px,4vw,48px);border:1px solid #D4C7B0;border-right:0;border-radius:6px 0 0 6px}
+.s4-calc .field{display:grid;grid-template-columns:minmax(110px,150px) minmax(0,1fr);gap:8px 20px;align-items:center;margin:0 0 22px}
+.s4-calc .field label{grid-column:1/-1;font:700 14px/1.35 Arial,sans-serif;color:#192836}
+.s4-calc .field input{min-width:0;font:17px Arial,sans-serif;color:#192836}
+.s4-calc .field input:not([data-sync]){border:1px solid #8E9396;border-radius:3px;padding:10px 12px;background:#fff;height:46px;width:100%}
+.s4-calc .field input:not([data-sync]):focus-visible,.s4-calc .field input[data-sync]:focus-visible{outline:2px solid #80602F;outline-offset:2px}
+.s4-calc .field input[data-sync]{width:100%;accent-color:#526B5C}
+.s4-inputs .btn{margin-top:6px;background:transparent;border:1px solid #192836;color:#192836}
+.s4-calc .results{background:#0B1724;color:#fff;padding:clamp(28px,4vw,48px);border-radius:0 6px 6px 0;display:flex;flex-direction:column;justify-content:center}
+.s4-calc .results h3{font:400 28px/1.15 Georgia,serif;margin:0 0 26px;color:#E2C38A}
+.s4-calc .results .small{display:block;font:14px/1.4 Arial,sans-serif;color:#cdd6da;margin:0}
+.s4-calc .results strong{display:block;font:400 clamp(32px,3.3vw,50px)/1.1 Georgia,serif;color:#fff;margin:6px 0 4px;letter-spacing:-.01em;transition:color .5s}
+.s4-calc .results strong.s4-tick{color:#E2C38A;transition:none}
+.s4-calc .results .bar{height:12px;background:#243848;border-radius:2px;margin:8px 0 26px;overflow:hidden}
+.s4-calc .results .bar span{display:block;height:100%;transition:width .7s cubic-bezier(.22,.61,.36,1)}
+.s4-calc .results #tradbar{background:#8aa1ad}.s4-calc .results #gbar{background:#C6A468}
+.s4-calc .results #annual{font-size:clamp(36px,3.8vw,58px);color:#E2C38A}
+.s4-calc .results #capital{margin-top:10px}
+.s4-calc .results[aria-invalid="true"]{outline:2px solid #C6A468}
+.s4-calc .disclaimer{max-width:900px;margin:28px 0 0;font-size:14px;color:#52606a}
+
+@media(max-width:900px){
+ .s4-hero-grid{grid-template-columns:1fr}
+ .s4-photo{max-width:520px}
+ .s4-calc .split{grid-template-columns:1fr}
+ .s4-inputs{border-right:1px solid #D4C7B0;border-radius:6px 6px 0 0}
+ .s4-calc .results{border-radius:0 0 6px 6px}
+}
+@media(max-width:480px){.s4-calc .field{grid-template-columns:minmax(88px,108px) minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.s4-calc .results .bar span,.s4-calc .results strong{transition:none}}
