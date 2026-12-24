@@ -5,6 +5,14 @@
 ## Что это
 Новый многостраничный сайт Glonari Housing Initiative (GHI), пакет клиента v3.1 от 11.12.2026, «Making Homes Affordable». Это общественное движение — НЕ сайт элитной недвижимости, НЕ благотворительный фонд по умолчанию, НЕ самостоятельное инвестпредложение. Не переносить код, тексты и модели из прежних проектов Glonari (Privé, Homes).
 
+## ПЕРВОЕ ПРАВИЛО ДЛЯ ФОТО И ВИДЕО (выполнять без напоминаний)
+Владелица кладёт обычные PNG-фото (и видео mp4) в `04_WORKING_VERSIONS/photo_sources/` (фото) и `04_WORKING_VERSIONS/assets_masters/video/` (видео). Если там есть файл, которого ещё нет в `05_WEBSITE/assets/` в облегчённом виде, или владелица сказала «я положила фото/видео», то СНАЧАЛА облегчи, и только потом занимайся страницей:
+1. Найди слот в `04_WORKING_VERSIONS/photo_sources/ФОТО_СЛОТЫ.md`: там для каждого исходника имя, размер в пикселях, пропорция и предельный вес. Если слота нет, спроси владелицу размер и пропорцию, не угадывай.
+2. Фото: JPG, прогрессивный, качество 76–78, sRGB, EXIF-поворот применить, метаданные убрать, обрезка по пропорции так, чтобы лица остались целыми (если лицо режется, покажи владелице, не режь вслепую), без увеличения исходника. Результат в `05_WEBSITE/assets/img/`, имя из таблицы. Исходные PNG не удалять и не менять. Лишние тяжёлые старые файлы не оставлять: перечисли, какие стали ненужными.
+3. Видео: без звука (`-an`), libx264, `yuv420p`, `+faststart`, preset slow. Две версии: компьютер и телефон (размеры в таблице), плюс постер JPG (первый кадр). Для лупа проверь первый и последний кадры; если скачок, сделай мягкое наложение (xfade) и покажи кадры шва. Результат в `05_WEBSITE/assets/video/`. Подключение на странице: атрибуты `data-video`, `data-video-m` (и `data-loop`) у нужной фигуры, как на `campaigns/first-million` (`#c2-pano`) и `mission` (`#m1-wide`).
+4. Проверь страницу на 1440, 768, 390, 320: картинки и видео загрузились, нет горизонтальной прокрутки и ошибок в консоли, лица не обрезаны, видео видно поверх картинки (`document.elementFromPoint` в центре блока даёт VIDEO). Выведи таблицу «файл, пиксели, КБ».
+5. Обнови `02_PROJECT_DOCUMENTS/ASSET_REGISTER.md` (новые файлы, источник PNG, «AI-сгенерировано, права не подтверждены»), CHANGELOG.md. Commit и push не делать.
+
 ## Источники (читать перед задачей)
 `01_CLIENT_SOURCE/GHI_v3.1_client_package/`: START_HERE.md, AGENTS.md, GHI_Master_Implementation_v3.1.pdf, `content/PAGE_CONTENT_AND_ACCEPTANCE.md`, `content/route_contracts.json`, `content/Glonari_Marketing_Legend_v1.0.docx`, `engineering/` (BUILD_SPEC.md, WALL_FIRST_GATE.md, design_tokens.json, financial_test_vectors.json, ACCEPTANCE_MATRIX.csv, MODULE_ACCEPTANCE.csv), `design/` (HTML-прототипы клиента, style.css, calculators.js), `reference/`, `assets/`.
 Рабочие документы: `02_PROJECT_DOCUMENTS/` (PROJECT_STATUS.md, DECISIONS.md, CONTENT_CONFLICTS.md, CONTENT_AUDIT.md, CHANGELOG.md, ASSET_REGISTER.md, DESIGN_SYSTEM_v0.2.md, SITE_MAP.md, IMPLEMENTATION_PLAN.md).

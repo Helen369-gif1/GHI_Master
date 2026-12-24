@@ -1,0 +1,91 @@
+/* mission.css — M01 Our Mission only (m1- prefix). */
+.m1-hero{padding:clamp(48px,6vw,88px) 0 clamp(56px,7vw,110px)}
+.m1-hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.m1-hero h1{font-size:clamp(46px,7vw,104px);line-height:1.02;letter-spacing:-.03em;margin:0}
+.m1-intro p{font-size:clamp(17px,1.5vw,20px);color:#e5e1d9;margin:0 0 24px;max-width:460px}
+.m1-bridge{background:linear-gradient(var(--navy) 0 50%,var(--ivory) 50% 100%);padding:0 0 clamp(36px,5vw,72px);margin-top:calc(-1 * clamp(28px,4vw,60px))}
+.m1-wide{margin:0;aspect-ratio:21/9;overflow:hidden;background:#E8DFCC}
+.m1-wide img{display:block;width:100%;height:100%;object-fit:cover}
+
+.m1-purpose{padding:clamp(28px,4vw,56px) 0 clamp(64px,8vw,120px)}
+.m1-purpose-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,96px);align-items:center}
+.m1-purpose h2{font-size:clamp(40px,5.6vw,84px);letter-spacing:-.025em;line-height:1.04;margin-bottom:24px}
+.m1-purpose .lead{max-width:470px}
+.m1-framed{margin:0;position:relative}
+.m1-framed img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;position:relative;z-index:1}
+.m1-framed::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #D4C7B0}
+
+.m1-approach{background:var(--paper);padding:clamp(56px,7vw,104px) 0 clamp(64px,8vw,120px)}
+.m1-approach h2{font-size:clamp(34px,4.6vw,66px);letter-spacing:-.02em;margin-bottom:clamp(32px,4vw,56px)}
+.m1-three{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:clamp(20px,3.5vw,52px);align-items:start}
+.m1-three img{display:block;width:100%;height:auto;object-fit:cover;margin-bottom:20px;background:#E8DFCC}
+.m1-a1{margin-top:0}.m1-a1 img{aspect-ratio:4/5}
+.m1-a2{margin-top:clamp(28px,5vw,72px)}.m1-a2 img{aspect-ratio:4/3}
+.m1-a3{margin-top:clamp(12px,2.5vw,36px)}.m1-a3 img{aspect-ratio:1/1}
+.m1-three h3{font-size:clamp(24px,2.2vw,30px);margin-bottom:8px}
+.m1-three p{margin:0;max-width:360px}
+
+.m1-values{background:#DCE0DA;background:color-mix(in srgb,#526B5C 20%,#FFFDF9);padding:clamp(56px,7vw,104px) 0}
+.m1-values-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.m1-values h2{font-size:clamp(36px,4.8vw,70px);letter-spacing:-.02em;line-height:1.05;margin-bottom:22px}
+.m1-values .lead{max-width:480px}
+.m1-values .secondary{color:#2f4a38;font:bold clamp(17px,1.5vw,20px) Georgia,serif}
+.m1-duo{position:relative;padding-bottom:clamp(60px,8vw,110px)}
+.m1-duo figure{margin:0;overflow:hidden;background:#E8DFCC}
+.m1-duo img{display:block;width:100%;height:100%;object-fit:cover}
+.m1-d1 img{object-position:85% 40%}
+.m1-d1{width:88%;margin-left:auto;aspect-ratio:16/10}
+.m1-d2{position:absolute;left:0;bottom:clamp(14px,2.5vw,30px);width:32%;aspect-ratio:4/5;border:8px solid #DCE0DA;border:8px solid color-mix(in srgb,#526B5C 20%,#FFFDF9)}
+.m1-note{position:absolute;right:0;bottom:0;margin:0;font-size:13px;color:#3d4d44}
+
+.m1-invite{padding:clamp(40px,5vw,72px) 0}
+.m1-invite-row{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.m1-gia{display:grid;grid-template-columns:clamp(84px,9vw,120px) 1fr;gap:clamp(16px,2.5vw,28px);align-items:center;max-width:720px}
+.m1-gia img{width:100%;height:auto;align-self:center;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:50%}
+.m1-gia p{margin:0 0 6px;font:clamp(22px,2.4vw,34px)/1.25 Georgia,serif;color:#fff}
+.m1-gia .secondary{color:#F0CE8D}
+
+@media(max-width:860px){
+ .m1-hero-grid,.m1-purpose-grid,.m1-values-grid{grid-template-columns:1fr}
+ .m1-hero-grid{gap:22px}
+ .m1-wide{aspect-ratio:16/9}
+ .m1-three{grid-template-columns:1fr 1fr}
+ .m1-a1,.m1-a2,.m1-a3{margin-top:0}
+ .m1-a3{grid-column:1/3}.m1-a3 img{aspect-ratio:16/9}
+ .m1-framed::before{inset:12px -10px -12px 12px}
+}
+@media(max-width:560px){
+ .m1-three{grid-template-columns:1fr}.m1-a3{grid-column:auto}
+ .m1-invite-row .btn{width:100%}
+}
+
+/* wide photo: video button */
+.m1-wide{position:relative}
+.m1-wide video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:1;background:#243848}
+.m1-vbtn{position:absolute;right:16px;bottom:16px;z-index:2;width:42px;height:42px;padding:0;border:1px solid rgba(245,240,230,.7);border-radius:50%;background:rgba(11,23,36,.62);color:#F5F0E6;cursor:pointer;display:grid;place-items:center}
+.m1-vbtn:hover{background:rgba(11,23,36,.88)}
+.m1-vbtn:focus-visible{outline:3px solid #C6A468;outline-offset:3px}
+.m1-vbtn i{display:block;width:12px;height:14px;border-left:4px solid currentColor;border-right:4px solid currentColor}
+.m1-vbtn[aria-pressed="true"] i{width:0;height:0;border-left:13px solid currentColor;border-right:0;border-top:8px solid transparent;border-bottom:8px solid transparent}
+
+/* entrances: only when JS is on and motion is allowed; replay on every return */
+@media(prefers-reduced-motion:no-preference){
+ .m1-js [data-m1]{opacity:0;transition:opacity .85s ease var(--d,0ms),transform .95s cubic-bezier(.22,.61,.36,1) var(--d,0ms),clip-path 1.2s cubic-bezier(.65,0,.2,1) var(--d,0ms)}
+ .m1-js [data-m1="up"]{transform:translateY(34px)}
+ .m1-js [data-m1="left"]{transform:translateX(-46px)}
+ .m1-js [data-m1="right"]{transform:translateX(46px)}
+ .m1-js [data-m1="pop"]{transform:scale(.86)}
+ .m1-js [data-m1="wipe"]{opacity:1;clip-path:inset(0 0 100% 0)}
+ .m1-js [data-m1="line"]{opacity:1;clip-path:inset(0 100% 0 0)}
+ .m1-js .m1-in [data-m1]{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
+ .m1-js .m1-noanim [data-m1],.m1-js .m1-noanim [data-m1-zoom] img{transition:none!important}
+ .m1-js [data-m1-zoom] img{transform:scale(1.1);transition:transform 1.6s cubic-bezier(.22,.61,.36,1) var(--d,0ms)}
+ .m1-js .m1-in [data-m1-zoom] img{transform:none}
+ .m1-js .m1-wide[data-m1="wipe"] img{transform:scale(1.07);transition:transform 1.8s cubic-bezier(.22,.61,.36,1)}
+ .m1-js .m1-in .m1-wide[data-m1="wipe"] img{transform:none}
+}
+.m1-hero,.m1-purpose,.m1-approach,.m1-values,.m1-invite{overflow-x:clip}
+@media(prefers-reduced-motion:no-preference) and (max-width:860px){
+ .m1-js [data-m1="left"]{transform:translateX(-24px)}
+ .m1-js [data-m1="right"]{transform:translateX(24px)}
+}
