@@ -3,7 +3,7 @@
 .m1-hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
 .m1-hero h1{font-size:clamp(46px,7vw,104px);line-height:1.02;letter-spacing:-.03em;margin:0}
 .m1-intro p{font-size:clamp(17px,1.5vw,20px);color:#e5e1d9;margin:0 0 24px;max-width:460px}
-.m1-bridge{background:linear-gradient(var(--navy) 0 50%,var(--ivory) 50% 100%);padding:0 0 clamp(36px,5vw,72px);margin-top:calc(-1 * clamp(28px,4vw,60px))}
+.m1-bridge{background:linear-gradient(var(--navy) 0 50%,var(--ivory) 50% 100%);padding:0 0 clamp(36px,5vw,72px)}
 .m1-wide{margin:0;aspect-ratio:21/9;overflow:hidden;background:#E8DFCC}
 .m1-wide img{display:block;width:100%;height:100%;object-fit:cover}
 
