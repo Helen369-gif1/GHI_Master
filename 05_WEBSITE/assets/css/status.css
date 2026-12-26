@@ -1,0 +1,22 @@
+/* status.css — batch 6c: status pages (J09, A11, E01) on the J03 v3- template, Meet Gia (S03), My Gia (A09). Prefix st-. No module text is invented. */
+.st-blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px) clamp(24px,4vw,56px)}
+.st-blocks .v3-block{padding:0;border-top:1px solid #D4C7B0;padding-top:16px}
+.st-ph{margin:0;font-size:15px;color:#4a5560}
+.st-id{display:inline-block;padding:12px 20px;border:1px dashed #8E9396;border-radius:3px;background:#fff;font:600 clamp(18px,2vw,24px)/1.2 Arial,sans-serif;letter-spacing:.06em;color:#192836}
+.st-fld{display:flex;flex-direction:column;gap:6px;max-width:420px}
+.st-fld label{font:700 14px/1.35 Arial,sans-serif;color:#192836}
+.st-fld input{font:17px/1.4 Arial,sans-serif;border:1px solid #8E9396;border-radius:3px;padding:11px 12px;background:#fff;width:100%}
+.st-fld input:focus-visible{outline:2px solid #80602F;outline-offset:2px}
+.st-link{color:#192836;font-weight:700;text-underline-offset:4px}
+.v3-card .v3-ico svg{display:block;max-width:100%;height:auto}
+.v3-card.st-card{grid-template-columns:auto minmax(0,1fr)}
+@media(max-width:800px){.st-blocks{grid-template-columns:1fr}.v3-card .v3-ico svg{width:88px;height:auto}.v3-card.st-card{grid-template-columns:1fr}}
+/* Gia portrait in the S03 hero */
+.tx-hero-ph.st-gia img{object-position:50% 22%}
+/* A09: module list inside the dashboard panel; current item in the My GHI panel */
+.st-list{list-style:none;margin:0 0 clamp(20px,2.4vw,32px);padding:0;border-top:1px solid #D4C7B0}
+.st-list li{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:baseline;padding:16px 0;border-bottom:1px solid #D4C7B0}
+.st-list b{font:400 clamp(20px,1.9vw,26px)/1.2 Georgia,serif;color:#192836}
+.st-list span{font-size:14px;color:#4a5560}
+.a1-nav a[aria-current="page"]{color:#C6A468}
+@media(max-width:560px){.st-hero-btn{display:block;text-align:center;width:100%}}
