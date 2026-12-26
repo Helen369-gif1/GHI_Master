@@ -42,3 +42,8 @@
  .iq-act .btn{width:100%;min-width:0}
 }
 @media(prefers-reduced-motion:reduce){.iq-chip span{transition:none}}
+.iq-note{margin:0;font:16px/1.5 Arial,sans-serif;color:#52606a}
+.iq-note a{color:#192836}
+.iq-tools{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 24px}
+.iq-tools a{font:700 16px/1.4 Arial,sans-serif;color:#192836;text-decoration:underline;text-underline-offset:4px}
+.iq-side .iq-photo:first-child{margin-top:0}
