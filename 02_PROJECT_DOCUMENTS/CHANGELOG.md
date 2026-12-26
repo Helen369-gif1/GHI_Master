@@ -72,3 +72,4 @@
 - `inquiry.css`: нижний отступ `.iq-hero` увеличен до clamp(56px,6vw,96px).
 - Версия CSS в HTML: `mission.css?v=20261225a`, `inquiry.css?v=20261225a`.
 - Зазор текст→видео: 1440 — 86 / 100 / 101 px (partner / partners / mission), 390 — 56 px на всех трёх. Горизонтальной прокрутки нет (PASS, Chrome, 1440 и 390). 768 и 320, консоль, скриншоты: NOT RUN. `campaigns/first-million` не менялся (видео без текста над ним).
+| 26.12.2026 | По указанию владелицы удалены 8 неиспользуемых картинок из `05_WEBSITE/assets/img/`: `sol-hero-1200`, `sol-pillar-1…3-800`, `sol-wide-1600`, `sol-wide-m-960`, `i1-hero-1100`, `i1-wide-1600` (.jpg). Ссылок на них в репозитории не было |
