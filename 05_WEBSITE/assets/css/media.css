@@ -49,3 +49,5 @@
 .n1-press{background:#EADEC8;background:color-mix(in srgb,#B99555 30%,#FFFDF9);color:#192836}
 .n1-press h2{color:#192836}
 .n1-press .secondary{color:#192836}
+/* media sub-pages (N02–N07, I03): empty-slot strip below the module list */
+.n2-slots{padding-top:0;margin-top:calc(-1*clamp(24px,3vw,48px))}
