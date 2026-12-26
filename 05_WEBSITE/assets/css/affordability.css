@@ -39,3 +39,4 @@
 }
 @media(max-width:480px){.s4-calc .field{grid-template-columns:minmax(88px,108px) minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.s4-calc .results .bar span,.s4-calc .results strong{transition:none}}
+.s4-calc .results h3:not(:first-child){margin-top:32px}

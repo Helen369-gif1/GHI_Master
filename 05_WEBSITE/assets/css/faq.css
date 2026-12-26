@@ -1,11 +1,12 @@
 /* faq.css — S06 Housing FAQs. Prefix s6-. Vocabulary of other pages: dark hero with rectangular photo overlapping into the light section, index rows with arrows (I01/T01), Gia band. */
 .s6-hero{padding:clamp(52px,6vw,96px) 0 0;position:relative;z-index:2}
-.s6-hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6.4fr);gap:clamp(24px,4vw,64px);align-items:end}
+.s6-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
 .s6-hero-txt{padding-bottom:clamp(44px,5vw,76px)}
-.s6-hero h1{font-size:clamp(38px,5.2vw,78px);line-height:1.05;letter-spacing:-.028em;margin:16px 0 clamp(18px,2vw,28px);max-width:9em}
+.s6-hero h1{font-size:clamp(34px,4vw,60px);line-height:1.05;letter-spacing:-.028em;margin:16px 0 clamp(18px,2vw,28px)}
 .s6-hero .lead{color:#e5e1d9;max-width:540px;margin:0 0 clamp(24px,3vw,40px);font-size:clamp(17px,1.5vw,21px)}
 .s6-hero-ph{margin:0 0 calc(-1*clamp(24px,3vw,48px));aspect-ratio:1100/754;overflow:hidden;border-radius:0;background:#243848;position:relative;z-index:1;box-shadow:0 30px 60px -30px #000a}
 .s6-hero-ph img{display:block;width:100%;height:100%;object-fit:cover}
+@media(min-width:1001px){.s6-hero-grid{align-items:stretch}.s6-hero-txt{align-self:center}.s6-hero-ph{aspect-ratio:auto;min-height:420px}.s6-hero-ph img{position:absolute;inset:0}}
 .s6-faq{background:#F5F0E6;padding:calc(clamp(48px,6vw,96px) + clamp(24px,3vw,48px)) 0 clamp(48px,6vw,96px)}
 .s6-list{list-style:none;margin:0;padding:0;border-top:1px solid #D4C7B0}
 .s6-list>li{border-bottom:1px solid #D4C7B0}
