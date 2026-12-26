@@ -1,0 +1,24 @@
+/* transparency.css — T01 Transparency Center. Prefix t1-. Calm trust page; spacing per DESIGN_SYSTEM §4а. */
+.t1-hero{padding:clamp(52px,6vw,96px) 0 clamp(48px,6vw,96px)}
+.t1-hero h1{font-size:clamp(40px,5.6vw,84px);line-height:1.05;letter-spacing:-.028em;margin:16px 0 clamp(18px,2vw,28px);max-width:12em}
+.t1-hero .lead{color:#e5e1d9;max-width:640px;margin:0 0 clamp(24px,3vw,40px);font-size:clamp(17px,1.5vw,21px)}
+.t1-modules{background:#F5F0E6;padding:clamp(48px,6vw,96px) 0}
+.t1-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,96px);align-items:start}
+.t1-intro{position:sticky;top:96px}
+.t1-intro h2{font-size:clamp(32px,3.8vw,56px);line-height:1.08;letter-spacing:-.02em;margin:16px 0 0}
+.t1-list{list-style:none;margin:0;padding:0;border-top:1px solid #D4C7B0;counter-reset:none}
+.t1-list li{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:clamp(12px,2vw,24px);align-items:start;padding:clamp(20px,2.6vw,32px) 0;border-bottom:1px solid #D4C7B0}
+.t1-n{font:700 13px/1.6 Arial,sans-serif;letter-spacing:.08em;color:#80602F;padding-top:6px}
+.t1-lab{font:700 12px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#80602F;margin:0 0 12px}
+.t1-body h3{font-family:Georgia,serif;font-size:clamp(24px,2.6vw,36px);line-height:1.15;letter-spacing:-.012em;margin:0;color:#192836}
+.t1-body p{font-size:clamp(16px,1.3vw,19px);line-height:1.55;color:#192836;margin:12px 0 0;max-width:34em}
+.t1-ext{display:inline-block;margin-top:16px;color:#192836;font-weight:700;border-bottom:1px solid #192836;text-decoration:none;padding-bottom:2px}
+.t1-ext:hover,.t1-ext:focus-visible{border-bottom-width:2px}
+.t1-go{align-self:center;justify-self:end;width:44px;height:44px;border:1px solid #B99555;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#192836;text-decoration:none;font-size:20px;transition:background .25s}
+.t1-go span{display:block;transition:transform .25s}
+.t1-go:hover,.t1-go:focus-visible{background:#B99555}
+.t1-go:hover span,.t1-go:focus-visible span{transform:translateX(3px)}
+.t1-go:focus-visible,.t1-ext:focus-visible{outline:3px solid #80602F;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.t1-go,.t1-go span{transition:none}}
+@media(max-width:900px){.t1-grid{grid-template-columns:1fr}.t1-intro{position:static}}
+@media(max-width:560px){.t1-hero .btn{display:block;text-align:center}.t1-list li{grid-template-columns:28px minmax(0,1fr)}.t1-go{display:none}}

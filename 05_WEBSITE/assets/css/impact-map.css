@@ -1,0 +1,49 @@
+/* impact-map.css — I02 Global Dream Map. Prefix i2-. Vocabulary of other pages: dark hero, panel overlapping into the light section (J04), rectangular photo, Gia band. The map is a field of dots with NO data points: nothing is plotted. */
+.i2-hero{padding:clamp(52px,6vw,96px) 0 calc(clamp(44px,5vw,76px) + clamp(48px,6vw,96px))}
+.i2-hero-txt{max-width:860px}
+.i2-hero h1{font-size:clamp(40px,6vw,92px);line-height:1.04;letter-spacing:-.03em;margin:16px 0 clamp(18px,2vw,28px)}
+.i2-hero .lead{color:#e5e1d9;max-width:620px;margin:0 0 clamp(24px,3vw,40px);font-size:clamp(17px,1.5vw,21px)}
+.i2-stage{display:flow-root;background:#F5F0E6;padding:0 0 clamp(48px,6vw,96px);position:relative}
+.i2-panel{background:#243848;color:#F5F0E6;margin-top:calc(-1*clamp(48px,6vw,96px));padding:clamp(20px,3vw,40px);position:relative;z-index:2;box-shadow:0 30px 60px -30px #0008}
+.i2-bar{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-end}
+.i2-seg{display:inline-flex;border:1px solid #B99555}
+.i2-seg button{font:700 14px/1 Arial,sans-serif;letter-spacing:.04em;color:#F5F0E6;background:transparent;border:0;padding:14px 26px;cursor:pointer}
+.i2-seg button.on{background:#C6A468;color:#0B1724}
+.i2-seg button:focus-visible,.i2-lay input:focus-visible+i{outline:3px solid #F0CE8D;outline-offset:2px}
+.i2-sel{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e2c38a;font-weight:700}
+.i2-sel select{min-width:240px;font:400 15px Arial,sans-serif;letter-spacing:0;text-transform:none;color:#F5F0E6;background:#0B1724;border:1px solid #5b6c78;padding:12px 14px;opacity:.85}
+.i2-layers{display:flex;flex-wrap:wrap;gap:12px 28px;margin:clamp(18px,2.4vw,28px) 0 0;padding-top:clamp(16px,2vw,24px);border-top:1px solid #ffffff26}
+.i2-lay{display:inline-flex;align-items:center;gap:10px;font-size:15px;cursor:pointer;position:relative;transition:opacity .3s}
+.i2-lay input{position:absolute;opacity:0;width:1px;height:1px}
+.i2-lay i{width:14px;height:14px;display:inline-block;border:2px solid #C6A468;transition:background .2s}
+.i2-lay[data-k=s] i{border-radius:50%}
+.i2-lay[data-k=p] i{border-radius:0}
+.i2-lay[data-k=i] i{transform:rotate(45deg);width:11px;height:11px}
+.i2-lay[data-k=o] i{border-radius:50%;border-color:#F5F0E6;box-shadow:0 0 0 3px #24384800,0 0 0 4px #F5F0E680}
+.i2-lay input:checked+i{background:#C6A468}
+.i2-lay[data-k=o] input:checked+i{background:#F5F0E6}
+.i2-lay:has(input:not(:checked)){opacity:.5}
+.i2-view{margin-top:clamp(16px,2.4vw,32px)}
+.i2-svg{display:block;width:100%;height:auto;max-height:68vh}
+.i2-b{fill:none;stroke:#F5F0E6;stroke-width:4.2;stroke-linecap:round;opacity:.42}
+.i2-note{margin:clamp(8px,1.4vw,16px) 0 0;text-align:center;font-size:15px;color:#e2c38a}
+.i2-rows{list-style:none;margin:0;padding:0;border-top:1px solid #ffffff26}
+.i2-rows li{display:flex;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid #ffffff26}
+.i2-rows span{font:400 clamp(30px,3vw,44px)/1 Georgia,serif;min-width:1.2em}
+.i2-rows em{font-style:normal;font-size:16px;color:#dfe2e4}
+.i2-listview{min-height:clamp(260px,34vw,460px)}
+.i2-low{background:#FFFDF9;padding:clamp(48px,6vw,96px) 0}
+.i2-low-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.i2-low h2{font-size:clamp(34px,4.4vw,64px);line-height:1.05;letter-spacing:-.026em;margin:0 0 clamp(18px,2vw,28px);color:#192836}
+.i2-low .lead{color:#3a4652;font-size:clamp(17px,1.5vw,21px);max-width:30em;margin:0 0 clamp(24px,3vw,36px)}
+.i2-acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
+.i2-low .secondary{color:#192836;border-bottom:2px solid #B99555;text-decoration:none}
+.i2-ph{margin:0;aspect-ratio:4/3;overflow:hidden;border-radius:0;background:#E8DFCC}
+.i2-ph img{display:block;width:100%;height:100%;object-fit:cover}
+/* dots reveal west to east, replays on every return */
+.m1-js .i2-b{opacity:0;transition:opacity .9s ease calc(var(--b)*110ms)}
+.m1-js .m1-in .i2-b{opacity:.42}
+.m1-js .m1-noanim .i2-b{transition:none!important}
+@media(prefers-reduced-motion:reduce){.i2-b,.m1-js .i2-b{opacity:.42;transition:none}.i2-lay{transition:none}}
+@media(max-width:1000px){.i2-low-grid{grid-template-columns:1fr}.i2-sel select{min-width:0;width:100%}.i2-sel{flex:1 1 220px}}
+@media(max-width:700px){.i2-b{stroke-width:5.4}.i2-svg{width:140%;max-width:none;margin-left:-20%}.i2-view{overflow:hidden}.i2-hero .btn,.i2-acts .btn{display:block;text-align:center;width:100%}.i2-seg{width:100%}.i2-seg button{flex:1}}

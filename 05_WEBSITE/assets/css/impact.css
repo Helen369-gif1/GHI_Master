@@ -1,0 +1,43 @@
+/* impact.css — I01 Impact Center. Prefix i1-. Rectangular photos, strict geometry; same components as other pages (hero, sand band, wide m1-wide panorama, index rows, Gia band). Spacing per DESIGN_SYSTEM §4а. No numbers: every metric is "not yet reported". */
+.i1-hero{padding:0}
+.i1-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;min-height:min(calc(100vh - 80px),820px)}
+.i1-hero-txt{align-self:center;padding:clamp(52px,6vw,96px) clamp(24px,4vw,64px) clamp(52px,6vw,96px) max(20px,calc((100vw - 1200px)/2));}
+.i1-hero h1{font-size:clamp(38px,5.4vw,80px);line-height:1.05;letter-spacing:-.028em;margin:16px 0 clamp(18px,2vw,28px);max-width:9em}
+.i1-hero .lead{color:#e5e1d9;max-width:520px;margin:0 0 clamp(24px,3vw,40px);font-size:clamp(17px,1.5vw,21px)}
+.i1-hero-ph{margin:0;overflow:hidden;border-radius:0;background:#243848;position:relative;min-height:100%}
+.i1-hero-ph picture{position:absolute;inset:0;display:block}
+.i1-hero-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.i1-prog{background:#FFFDF9;padding:clamp(48px,6vw,96px) 0}
+.i1-prog h2{font-size:clamp(32px,4.4vw,64px);line-height:1.06;letter-spacing:-.024em;margin:16px 0 clamp(32px,4vw,56px);max-width:15em;color:#192836}
+.i1-g{padding:clamp(24px,3vw,40px) 0;border-bottom:1px solid #D4C7B0}
+.i1-hou{background:#F5F0E6;margin:clamp(24px,3vw,40px) calc(-1*clamp(20px,3vw,40px)) 0;padding:clamp(24px,3vw,40px) clamp(20px,3vw,40px);border-bottom:0}
+.i1-gh{display:flex;align-items:center;gap:clamp(16px,2vw,32px);margin-bottom:clamp(20px,2.4vw,32px)}
+.i1-gh h3{font:400 clamp(26px,2.8vw,40px)/1.1 Georgia,serif;letter-spacing:-.01em;color:#192836;margin:0;white-space:nowrap}
+.i1-gh::after{content:"";flex:1;height:1px;background:#B99555}
+.i1-g ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.i1-g li{padding:0 clamp(16px,2.4vw,40px);border-left:1px solid #D4C7B0}
+.i1-g li:first-child{padding-left:0;border-left:0}
+.i1-g strong{display:block;font-size:clamp(18px,1.6vw,22px);font-weight:700;line-height:1.25;color:#192836;margin:0 0 8px}
+.i1-g span{display:block;font-size:15px;color:#4a5560}
+.i1-g i{font-style:normal;font-family:Georgia,serif;color:#80602F;margin-right:6px}
+.i1-pano{margin:0;padding:0}
+.i1-pano .m1-wide{aspect-ratio:21/9}
+.i1-state{background:#FFFDF9;padding:clamp(48px,6vw,96px) 0}
+.i1-state-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.i1-state h2{font-size:clamp(34px,4.6vw,68px);line-height:1.05;letter-spacing:-.026em;margin:16px 0 clamp(18px,2vw,28px);color:#192836}
+.i1-state .lead{color:#3a4652;font-size:clamp(17px,1.5vw,21px);max-width:30em;margin:0 0 clamp(20px,2.4vw,32px)}
+.i1-links{display:flex;flex-wrap:wrap;gap:16px 40px}
+.i1-state .secondary{color:#192836;border-bottom:2px solid #B99555}
+.i1-list{list-style:none;margin:0;padding:0;border-left:1px solid #D4C7B0;padding-left:clamp(24px,4vw,64px)}
+.i1-list li{border-bottom:1px solid #D4C7B0}
+.i1-list li:first-child{border-top:1px solid #D4C7B0}
+.i1-row{display:grid;grid-template-columns:minmax(0,1fr) 40px;align-items:center;gap:16px;padding:clamp(20px,2.4vw,30px) 0;color:#192836;text-decoration:none}
+.i1-t{font-family:Georgia,serif;font-size:clamp(22px,2.2vw,34px);line-height:1.15;letter-spacing:-.01em}
+.i1-ar{font-size:28px;line-height:1;justify-self:end;padding-right:4px;transition:transform .3s}
+.i1-row:hover .i1-ar,.i1-row:focus-visible .i1-ar{transform:translateX(-6px)}
+.i1-row:hover .i1-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.i1-row:focus-visible{outline:3px solid #80602F;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.i1-ar{transition:none}}
+@media(max-width:1000px){.i1-hero-grid{min-height:0}.i1-hero-grid,.i1-state-grid{grid-template-columns:1fr}.i1-list{border-left:0;padding-left:0}.i1-hero-txt{padding:clamp(44px,8vw,64px) 20px 36px}.i1-hero-ph{aspect-ratio:4/3;min-height:0}}
+@media(max-width:700px){.i1-g ul{grid-template-columns:1fr;gap:20px}.i1-g li,.i1-g li:first-child{padding:0 0 20px;border-left:0;border-bottom:1px solid #D4C7B0}.i1-g li:last-child{border-bottom:0;padding-bottom:0}.i1-gh h3{white-space:normal}.i1-hou{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+@media(max-width:560px){.i1-hero .btn{display:block;text-align:center}}
