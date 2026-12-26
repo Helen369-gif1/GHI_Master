@@ -20,3 +20,6 @@
 .st-list span{font-size:14px;color:#4a5560}
 .a1-nav a[aria-current="page"]{color:#C6A468}
 @media(max-width:560px){.st-hero-btn{display:block;text-align:center;width:100%}}
+/* batch 6e: admin pages on the X01 template */
+.st-panel{background:#FFFDF9;border:1px solid #D4C7B0;border-radius:6px;padding:clamp(24px,4vw,48px)}
+.x1-nav a[aria-current="page"]{color:#C6A468}
