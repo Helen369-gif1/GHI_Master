@@ -29,3 +29,8 @@
 
 ## 21.12.2026 — P01 (05_WEBSITE/people/index.html)
 Метод: видимый текст сборки сравнён программно с `design/P01.html` клиента (по строкам). Совпадает всё, кроме: переносы строк в H1 и слогане (визуальные); временные тексты состояний/пагинации (CC-38); «Design sample» вместо «Design sample · not an actual supporter» (CC-41); подписи «Illustrative photography» (служебные); убраны «View founding state», developer-подпись, «Design reference index». Абзац первого экрана — клиентский (CC-43; макет v7 содержал другой текст). Доказательство: вывод скрипта сравнения в сессии; скриншоты в `04_WORKING_VERSIONS/stage-01/boards_v7/`.
+
+## 27.12.2026 — этап 09 и подвал
+- Этап 09 (по `QA_REPORT_09.md`): 86 из 86 маршрутов — h1 и CTA совпадают с контрактом; фраза Gia — 84 из 86 (на H01 и P01 из прототипа). Тексты модулей не сверялись там, где их нет («Awaiting approved copy»).
+- 27.12: из подвала всех 86 страниц по указанию владелицы убрана фраза «Production requires approved privacy, terms, governance, accessibility and contact links.» (DEC-95).
+- Отчёт о пропусках 27.12: 57 страниц с «Awaiting approved copy» (253 пометки), ещё I01 и I02 с пустыми ячейками «Awaiting verified publication».

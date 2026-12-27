@@ -75,3 +75,6 @@
 | 26.12.2026 | По указанию владелицы удалены 8 неиспользуемых картинок из `05_WEBSITE/assets/img/`: `sol-hero-1200`, `sol-pillar-1…3-800`, `sol-wide-1600`, `sol-wide-m-960`, `i1-hero-1100`, `i1-wide-1600` (.jpg). Ссылок на них в репозитории не было |
 
 | 27.12.2026 | P01 (`people/index.html`): убрана подпись под коллажем из четырёх фото (по просьбе владелицы) |
+
+| 27.12.2026 | Подвал 86 страниц `05_WEBSITE`: убрана фраза «Production requires approved privacy, terms, governance, accessibility and contact links.» Остальное на сайте не менялось (DEC-95) |
+| 27.12.2026 | `02_PROJECT_DOCUMENTS` обновлена по документам проекта GHI_Master (DECISIONS, PROJECT_STATUS, CONTENT_CONFLICTS, CONTENT_AUDIT, QA_REPORT_09). Commit и push не делались |
