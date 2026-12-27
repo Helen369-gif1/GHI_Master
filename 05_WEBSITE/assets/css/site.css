@@ -55,7 +55,7 @@ html{scroll-padding-top:100px}
 
 /* DEC-39: submenus (client colours and existing sizes only) */
 .nsub{position:relative;display:flex;align-items:center;gap:2px}
-.nsub-btn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:8px 3px}
+.nsub-btn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:8px 3px;min-width:24px;min-height:24px}
 .nsub-list{display:none;position:absolute;top:100%;left:-14px;margin:0;padding:8px 0;list-style:none;background:#0b1724;border-top:2px solid #b99555;min-width:100%;z-index:70}
 .nsub:hover .nsub-list,.nsub:focus-within .nsub-list,.nsub.open .nsub-list{display:block}
 .nsub.dismissed .nsub-list{display:none}
@@ -81,3 +81,6 @@ html{scroll-padding-top:100px}
 .nav.on-light .nsub.is-current{border-bottom-color:#b99555}
 .nav.on-light .nsub.is-current>a,.nav.on-light .nsub.is-current>.nsub-btn{color:#80602f}
 body:has(.nav details[open]) .float-gia{visibility:hidden}
+/* QA 27.12: contrast of small footer text on navy (was #52606a, 2.78:1) */
+.footgrid .small,.footgrid p.small,footer .small{color:#cdd6da}
+.idcard>.small{color:#cdd6da}
