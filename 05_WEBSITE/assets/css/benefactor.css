@@ -4,3 +4,6 @@
 .s-gia{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:center;max-width:560px}
 .s-gia img{width:56px;height:56px;object-fit:cover;object-position:50% 15%}
 .s-gia p{margin:0 0 4px;font:20px/1.35 Georgia,serif}
+
+/* 28.12.2026: кадрирование фото, чтобы головы и лица не обрезались */
+@media(min-width:641px) and (max-width:900px){.hero img[src*="solution-1400"]{height:auto;min-height:0;aspect-ratio:3/2;align-self:center}}

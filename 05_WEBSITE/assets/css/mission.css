@@ -89,3 +89,6 @@
  .m1-js [data-m1="left"]{transform:translateX(-24px)}
  .m1-js [data-m1="right"]{transform:translateX(24px)}
 }
+
+/* 28.12.2026: кадрирование фото, чтобы головы и лица не обрезались */
+@media(max-width:860px){.m1-a3 img{object-position:50% 8%}}

@@ -142,3 +142,11 @@ font-family:var(--sans);font-size:18px;line-height:1.52;color:var(--ink);backgro
 .g-tag{white-space:nowrap}
 
 .g-photo{background:#E8DFCC}
+
+/* 28.12.2026: кадрирование фото, чтобы головы и лица не обрезались */
+@media(max-width:900px){.g-collage img[src*="collage-small-2"]{object-position:50% 0}}
+@media(max-width:560px){
+ .g-fig img[src*="progress-"]{height:auto;aspect-ratio:3/2}
+ .g-pic:has(img[src*="working-families"]){height:auto}
+ .g-pic img[src*="working-families"]{height:auto;aspect-ratio:1200/887}
+}

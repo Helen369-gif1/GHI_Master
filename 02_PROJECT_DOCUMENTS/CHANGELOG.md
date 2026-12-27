@@ -78,3 +78,4 @@
 
 | 27.12.2026 | Подвал 86 страниц `05_WEBSITE`: убрана фраза «Production requires approved privacy, terms, governance, accessibility and contact links.» Остальное на сайте не менялось (DEC-95) |
 | 27.12.2026 | `02_PROJECT_DOCUMENTS` обновлена по документам проекта GHI_Master (DECISIONS, PROJECT_STATUS, CONTENT_CONFLICTS, CONTENT_AUDIT, QA_REPORT_09). Commit и push не делались |
+| 28.12.2026 | Кадрирование фото на телефоне (только CSS: `mission.css`, `v6.css`, `benefactor.css`, `supporter.css`, `get-involved.css`, `people.css`): M01, H01, J01, B01, P01, P02. Фото, тексты и HTML не менялись. Часть правил действует и на планшете 768 (M01, H01, B01). Проверено в Chromium: 320, 390, 768, 1440; commit и push не делались |

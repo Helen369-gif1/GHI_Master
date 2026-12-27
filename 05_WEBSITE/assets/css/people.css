@@ -119,3 +119,6 @@ background:var(--paper);color:var(--ink);font:16px/1.6 Arial,sans-serif}
 .p7-voice .ph img{object-position:50% 0%!important}
 
 .p7-ig .m .p7-video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+
+/* 28.12.2026: фото двора на телефоне показывается целиком, люди по краям не обрезаются */
+@media(max-width:700px){.p7-ig .two div:has(img[src*="inter-small-1"]){aspect-ratio:800/351}}

@@ -6,3 +6,6 @@
 .p-gia img{width:56px;height:56px;object-fit:cover;object-position:50% 15%}
 .p-gia p{margin:0 0 4px;font:20px/1.35 Georgia,serif}
 @media(max-width:1000px){.profile img:first-child{max-height:360px}}
+
+/* 28.12.2026: кадрирование фото, чтобы головы и лица не обрезались */
+@media(max-width:1000px){.profile>img:first-child{object-position:50% 0}}

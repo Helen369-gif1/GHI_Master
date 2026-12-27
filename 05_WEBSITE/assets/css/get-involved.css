@@ -43,3 +43,10 @@ img{display:block}
 .ob .g-ribbon:not(.g-mq) .g-fig{flex:1 1 0;min-width:0;margin:0;aspect-ratio:auto}
 .ob .g-ribbon:not(.g-mq) img{display:block;width:100%;height:100%;object-fit:cover}
 @media(max-width:900px){.ob .g-prompt{font-size:32px}.ob .g-ribbon:not(.g-mq) .g-fig:nth-of-type(n+4){display:none}}
+
+/* 28.12.2026: кадрирование фото, чтобы головы и лица не обрезались */
+@media(max-width:760px){.gi-hero img{object-position:50% 18%}}
+@media(max-width:700px){
+ .ob .g-ribbon:not(.g-mq){height:auto}
+ .ob .g-ribbon:not(.g-mq) img{height:auto;aspect-ratio:1/1}
+}
